@@ -1,9 +1,624 @@
 {
-  "generatedAt": "2027-01-01T18:50:05.994Z",
+  "generatedAt": "2027-01-02T17:27:43.492Z",
   "source": "https://www.dreamworkhq.com",
   "list": "New-Grad-Software-Engineer-Jobs",
-  "count": 2789,
+  "count": 2793,
   "listings": [
+    {
+      "id": "1bb238c5-b87e-42d6-beb0-551a61b8e2cd",
+      "title": "Data Scientist Assistant 1 - Hybrid",
+      "company": "Vanderbilt University Medical Center",
+      "companyDomain": "vumc.org",
+      "location": "Nashville, TN",
+      "remoteType": "hybrid",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "ai_explicit",
+      "postedAt": "2027-01-02T17:17:41.437Z",
+      "firstIndexedAt": "2027-01-02T17:17:51.247Z",
+      "url": "https://www.dreamworkhq.com/job/1bb238c5-b87e-42d6-beb0-551a61b8e2cd?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "f43c51ed-20a8-44eb-abe2-0b4584dc2461",
+      "title": "Junior Rhapsody Developer",
+      "company": "Cagents",
+      "companyDomain": "cai.io",
+      "location": "NJ-CLIENT-STATE",
+      "remoteType": "hybrid",
+      "salaryMin": 93600,
+      "salaryMax": 114400,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-22T17:02:32.301Z",
+      "firstIndexedAt": "2027-01-02T14:34:53.093Z",
+      "url": "https://www.dreamworkhq.com/job/f43c51ed-20a8-44eb-abe2-0b4584dc2461?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "38af0c8d-d344-4f61-9970-d009a827df7c",
+      "title": "QA/QC CAD Technician - Mi-Tech Services, Inc.",
+      "company": "Michelscorporation",
+      "companyDomain": "michels.us",
+      "location": "Colorado",
+      "remoteType": "onsite",
+      "salaryMin": 49920,
+      "salaryMax": 64480,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-28T15:50:25.000Z",
+      "firstIndexedAt": "2027-01-02T10:31:32.464Z",
+      "url": "https://www.dreamworkhq.com/job/38af0c8d-d344-4f61-9970-d009a827df7c?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "e3828ebf-9756-4c97-a679-83b173cc6771",
+      "title": "Data Scientist",
+      "company": "Avera",
+      "companyDomain": "avera.org",
+      "location": "Sioux Falls, SD",
+      "remoteType": "hybrid",
+      "salaryMin": 82680,
+      "salaryMax": 124280,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "ai_first",
+      "postedAt": "2026-12-31T10:20:40.653Z",
+      "firstIndexedAt": "2027-01-02T04:36:41.948Z",
+      "url": "https://www.dreamworkhq.com/job/e3828ebf-9756-4c97-a679-83b173cc6771?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "0b9b4529-90e1-4b1c-b331-01be3586e3be",
+      "title": "Information Security Analyst I",
+      "company": "Geographic Solutions",
+      "companyDomain": "geographicsolutions.com",
+      "location": "Palm Harbor, FL",
+      "remoteType": "hybrid",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2027-01-01T10:05:54.000Z",
+      "firstIndexedAt": "2027-01-02T02:44:24.660Z",
+      "url": "https://www.dreamworkhq.com/job/0b9b4529-90e1-4b1c-b331-01be3586e3be?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "aa548be0-8c02-4f0b-9df4-3d4a1edc9600",
+      "title": "Associate AI Engineer",
+      "company": "Hawaii Medical Service Association",
+      "companyDomain": "hmsa.com",
+      "location": "818 Keeaumoku Street",
+      "remoteType": "hybrid",
+      "salaryMin": 59000,
+      "salaryMax": 116000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "ai_first",
+      "postedAt": "2027-01-01T02:41:57.000Z",
+      "firstIndexedAt": "2027-01-02T02:44:16.137Z",
+      "url": "https://www.dreamworkhq.com/job/aa548be0-8c02-4f0b-9df4-3d4a1edc9600?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "d31a76a1-6ed8-48a8-8a2b-e168f35f3384",
+      "title": "QA Production Technician",
+      "company": "Revelyst",
+      "companyDomain": "revelyst.com",
+      "location": "Carlsbad, CA",
+      "remoteType": "onsite",
+      "salaryMin": 41600,
+      "salaryMax": 49920,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2027-01-01T13:53:50.000Z",
+      "firstIndexedAt": "2027-01-02T02:44:09.508Z",
+      "url": "https://www.dreamworkhq.com/job/d31a76a1-6ed8-48a8-8a2b-e168f35f3384?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "f763303e-6466-4f8f-b48b-fec7ded79604",
+      "title": "Information Security Engineer I",
+      "company": "San Manuel Casinos",
+      "companyDomain": "sanmanuelcasinos.com",
+      "location": "San Manuel Commons - 636 Brier",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2027-01-01T11:36:06.000Z",
+      "firstIndexedAt": "2027-01-02T02:44:04.308Z",
+      "url": "https://www.dreamworkhq.com/job/f763303e-6466-4f8f-b48b-fec7ded79604?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "64ff2957-e7aa-45d4-acb3-06550991f926",
+      "title": "Telecommunications Specialist (Wildland Fire - Land Mobile Radio/Field Communications)",
+      "company": "Office of the Secretary of the Interior",
+      "companyDomain": "interior.gov",
+      "location": "Billings, Montana",
+      "remoteType": "onsite",
+      "salaryMin": 50460,
+      "salaryMax": 50460,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2027-01-01T19:09:51.000Z",
+      "firstIndexedAt": "2027-01-02T02:42:37.925Z",
+      "url": "https://www.dreamworkhq.com/job/64ff2957-e7aa-45d4-acb3-06550991f926?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "e39357e8-51cc-418d-883f-ffca275d124c",
+      "title": "Microsoft Windows Infrastructure Engineer",
+      "company": "Lyntris",
+      "companyDomain": "lyntris.com",
+      "location": "San Diego, CA",
+      "remoteType": "onsite",
+      "salaryMin": 115000,
+      "salaryMax": 145000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2027-01-01T10:35:24.000Z",
+      "firstIndexedAt": "2027-01-02T02:42:37.925Z",
+      "url": "https://www.dreamworkhq.com/job/e39357e8-51cc-418d-883f-ffca275d124c?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "c24dc9d8-1b4f-43a2-ac83-0d61399479c8",
+      "title": "Software Developer I (Hybrid)",
+      "company": "Intact Insurance Specialty Solutions",
+      "companyDomain": "intactinsurance.com",
+      "location": "Canton, Massachusetts, 02021, United States",
+      "remoteType": "hybrid",
+      "salaryMin": 84000,
+      "salaryMax": 98000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2027-01-01T15:00:55.000Z",
+      "firstIndexedAt": "2027-01-02T02:42:24.760Z",
+      "url": "https://www.dreamworkhq.com/job/c24dc9d8-1b4f-43a2-ac83-0d61399479c8?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "d8b33096-828a-4976-9a11-63acc7bf69d4",
+      "title": "IT Security Analyst",
+      "company": "SBM Management Services",
+      "companyDomain": "sbmmanagement.com",
+      "location": "OFFICESTL001 St Louis",
+      "remoteType": null,
+      "salaryMin": 85490,
+      "salaryMax": 85490,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2027-01-01T18:08:21.000Z",
+      "firstIndexedAt": "2027-01-02T02:41:24.201Z",
+      "url": "https://www.dreamworkhq.com/job/d8b33096-828a-4976-9a11-63acc7bf69d4?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "4575c6ef-3ac3-4005-bef6-d9c9d196f3c5",
+      "title": "Junior Java Developer",
+      "company": "OmegaHires",
+      "companyDomain": "omegahires.com",
+      "location": "Alpharetta, GA",
+      "remoteType": "onsite",
+      "salaryMin": 47840,
+      "salaryMax": 68640,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2027-01-01T05:55:50.000Z",
+      "firstIndexedAt": "2027-01-02T02:40:33.374Z",
+      "url": "https://www.dreamworkhq.com/job/4575c6ef-3ac3-4005-bef6-d9c9d196f3c5?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "18c79b3e-83b4-436f-b77a-e7dd35f9bd8d",
+      "title": "Business Data Analyst",
+      "company": "Towne Family of Companies",
+      "companyDomain": "townebank.com",
+      "location": "Norfolk, Virginia, 23510, United States",
+      "remoteType": "onsite",
+      "salaryMin": 82200,
+      "salaryMax": 110000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2027-01-01T06:05:46.000Z",
+      "firstIndexedAt": "2027-01-02T02:40:03.430Z",
+      "url": "https://www.dreamworkhq.com/job/18c79b3e-83b4-436f-b77a-e7dd35f9bd8d?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "c4ee6f05-2e39-4cc7-97fb-a55db50c84c5",
+      "title": "Systems Engineer, Flight Controls",
+      "company": "BETA Technologies",
+      "companyDomain": "betatechnologies.com",
+      "location": "South Burlington, Vermont, United States",
+      "remoteType": "onsite",
+      "salaryMin": 88000,
+      "salaryMax": 100000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2027-01-01T01:44:53.000Z",
+      "firstIndexedAt": "2027-01-02T02:39:37.945Z",
+      "url": "https://www.dreamworkhq.com/job/c4ee6f05-2e39-4cc7-97fb-a55db50c84c5?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "72404688-bc5c-4ee3-a3e3-3fc4fa7073f9",
+      "title": "Junior Full-Stack Software Engineer",
+      "company": "Flexi Software",
+      "companyDomain": "flexi.com",
+      "location": "Atlanta, GA",
+      "remoteType": "hybrid",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2027-01-01T01:31:39.000Z",
+      "firstIndexedAt": "2027-01-02T02:39:18.704Z",
+      "url": "https://www.dreamworkhq.com/job/72404688-bc5c-4ee3-a3e3-3fc4fa7073f9?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "163ae632-c0b3-4ed1-8101-259a6df58a73",
+      "title": "Full Stack Java Engineer - Associate",
+      "company": "Deutsche Bank",
+      "companyDomain": "db.com",
+      "location": "Cary, 3000 CentreGreen Way",
+      "remoteType": "hybrid",
+      "salaryMin": 85000,
+      "salaryMax": 118000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2027-01-01T02:17:15.000Z",
+      "firstIndexedAt": "2027-01-02T02:39:02.407Z",
+      "url": "https://www.dreamworkhq.com/job/163ae632-c0b3-4ed1-8101-259a6df58a73?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "36bc36f2-0f88-46b9-86bd-47bdefe0d1dd",
+      "title": "Data Engineer II",
+      "company": "Northwestern Mutual",
+      "companyDomain": "northwesternmutual.com",
+      "location": "Milwaukee, WI Corporate",
+      "remoteType": "hybrid",
+      "salaryMin": 98320,
+      "salaryMax": 147480,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2027-01-01T11:32:15.000Z",
+      "firstIndexedAt": "2027-01-02T02:39:02.407Z",
+      "url": "https://www.dreamworkhq.com/job/36bc36f2-0f88-46b9-86bd-47bdefe0d1dd?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "994222e2-0380-4cae-ab28-58e644264731",
+      "title": "Systems Engineer l",
+      "company": "Stored Energy Systems",
+      "companyDomain": "sens-usa.com",
+      "location": "Longmont, CO, US",
+      "remoteType": "hybrid",
+      "salaryMin": 83000,
+      "salaryMax": 124000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2027-01-01T04:11:25.000Z",
+      "firstIndexedAt": "2027-01-02T02:38:34.303Z",
+      "url": "https://www.dreamworkhq.com/job/994222e2-0380-4cae-ab28-58e644264731?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "d2f15990-ced4-477e-acce-d26c1f47cc2e",
+      "title": "C2 Infrastructure Engineer",
+      "company": "Lyntris",
+      "companyDomain": "lyntris.com",
+      "location": "San Diego, CA",
+      "remoteType": "onsite",
+      "salaryMin": 115000,
+      "salaryMax": 145000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2027-01-01T16:35:56.000Z",
+      "firstIndexedAt": "2027-01-02T02:38:21.055Z",
+      "url": "https://www.dreamworkhq.com/job/d2f15990-ced4-477e-acce-d26c1f47cc2e?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "59199473-1ab7-4767-b3c3-1070a569847c",
+      "title": "Cloud Solution Architecture IC2",
+      "company": "Microsoft",
+      "companyDomain": "microsoft.com",
+      "location": "De, Delaware, United States",
+      "remoteType": null,
+      "salaryMin": 62000,
+      "salaryMax": 100000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "ai_explicit",
+      "postedAt": "2027-01-01T14:24:44.000Z",
+      "firstIndexedAt": "2027-01-02T02:38:09.449Z",
+      "url": "https://www.dreamworkhq.com/job/59199473-1ab7-4767-b3c3-1070a569847c?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "894f73c0-8213-4ba6-a32a-a47feab274f9",
+      "title": "Data Scientist",
+      "company": "Avera",
+      "companyDomain": "avera.org",
+      "location": "Avera Downtown Building-Sioux Falls",
+      "remoteType": "onsite",
+      "salaryMin": 82680,
+      "salaryMax": 124280,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "ai_first",
+      "postedAt": "2027-01-01T11:59:58.000Z",
+      "firstIndexedAt": "2027-01-02T02:38:09.449Z",
+      "url": "https://www.dreamworkhq.com/job/894f73c0-8213-4ba6-a32a-a47feab274f9?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "b8aeacb0-0c6a-4c61-88e0-4c311d4ae345",
+      "title": "Entry Level AI Engineer",
+      "company": "Red Hawk Technologies",
+      "companyDomain": "redhawk-tech.com",
+      "location": "Cincinnati, OH",
+      "remoteType": "remote",
+      "salaryMin": 83200,
+      "salaryMax": 83200,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "ai_first",
+      "postedAt": "2027-01-01T08:09:49.000Z",
+      "firstIndexedAt": "2027-01-02T02:37:56.306Z",
+      "url": "https://www.dreamworkhq.com/job/b8aeacb0-0c6a-4c61-88e0-4c311d4ae345?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "85c15363-d830-4d80-8f78-04a738cd87bf",
+      "title": "Cloud Hardware Engineer, AWS - Early Career (2027)",
+      "company": "Amazon",
+      "companyDomain": "amazon.com",
+      "location": "Seattle, Washington, USA",
+      "remoteType": "onsite",
+      "salaryMin": 116100,
+      "salaryMax": 116100,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2027-01-01T05:29:18.000Z",
+      "firstIndexedAt": "2027-01-02T02:37:24.023Z",
+      "url": "https://www.dreamworkhq.com/job/85c15363-d830-4d80-8f78-04a738cd87bf?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "e6a5dba9-b02f-42de-9661-1ccfb7d8cf13",
+      "title": "Test Engineer 1",
+      "company": "Intervala",
+      "companyDomain": "intervala.com",
+      "location": "Mount Pleasant, PA, US",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2027-01-01T06:39:18.000Z",
+      "firstIndexedAt": "2027-01-02T02:37:17.272Z",
+      "url": "https://www.dreamworkhq.com/job/e6a5dba9-b02f-42de-9661-1ccfb7d8cf13?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "4c55f6e8-0432-4f15-b1a9-9df55fed6b9e",
+      "title": "Associate II, Infrastructure Engineering",
+      "company": "Alcon",
+      "companyDomain": "alcon.com",
+      "location": "Johns Creek Manufacturing - JCM",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2027-01-01T12:24:27.000Z",
+      "firstIndexedAt": "2027-01-02T02:37:11.741Z",
+      "url": "https://www.dreamworkhq.com/job/4c55f6e8-0432-4f15-b1a9-9df55fed6b9e?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "557edb7e-54d7-4f3f-a50c-14158e104e51",
+      "title": "Cloud Engineer",
+      "company": "Parsons Corporation",
+      "companyDomain": "parsons.com",
+      "location": "US - MD (Field Location)",
+      "remoteType": null,
+      "salaryMin": 134100,
+      "salaryMax": 241400,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2027-01-01T11:29:15.000Z",
+      "firstIndexedAt": "2027-01-02T02:36:20.111Z",
+      "url": "https://www.dreamworkhq.com/job/557edb7e-54d7-4f3f-a50c-14158e104e51?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "df280d73-90a6-4e88-a46a-deca4950e4ea",
+      "title": "Wiring QA Technician - Des Moines",
+      "company": "Volt",
+      "companyDomain": "volt.no",
+      "location": "Des Moines, IA (2)",
+      "remoteType": "onsite",
+      "salaryMin": 45760,
+      "salaryMax": 52000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2027-01-01T00:22:44.000Z",
+      "firstIndexedAt": "2027-01-02T02:36:07.625Z",
+      "url": "https://www.dreamworkhq.com/job/df280d73-90a6-4e88-a46a-deca4950e4ea?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "fbdbc68a-26d5-464a-993b-a0e6cb774af5",
+      "title": "Software Developer I (Summer 2027 IT Boot Camper)",
+      "company": "Medical Mutual",
+      "companyDomain": "medmutual.com",
+      "location": "Cleveland, Ohio, 44144, United States",
+      "remoteType": "hybrid",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2027-01-01T08:26:49.000Z",
+      "firstIndexedAt": "2027-01-02T02:35:34.073Z",
+      "url": "https://www.dreamworkhq.com/job/fbdbc68a-26d5-464a-993b-a0e6cb774af5?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "3325a509-0fc7-4b23-83ef-559a48a3bc55",
+      "title": "Direct Hire Public Notice - Data Scientist",
+      "company": "Nuclear Regulatory Commission",
+      "companyDomain": "nrc.gov",
+      "location": "Rockville, Maryland",
+      "remoteType": "hybrid",
+      "salaryMin": 57736,
+      "salaryMax": 57736,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2027-01-01T19:49:11.000Z",
+      "firstIndexedAt": "2027-01-02T02:35:34.073Z",
+      "url": "https://www.dreamworkhq.com/job/3325a509-0fc7-4b23-83ef-559a48a3bc55?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "42ff42a1-9765-43dc-94f0-93287c3e2a1a",
+      "title": "Microsoft Power Platform Developer and Data Analyst",
+      "company": "Booz Allen Hamilton",
+      "companyDomain": "boozallen.com",
+      "location": "USA, VA, Alexandria (6361 Walker Ln)",
+      "remoteType": "hybrid",
+      "salaryMin": 62000,
+      "salaryMax": 141000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2027-01-01T11:35:24.000Z",
+      "firstIndexedAt": "2027-01-02T02:35:28.035Z",
+      "url": "https://www.dreamworkhq.com/job/42ff42a1-9765-43dc-94f0-93287c3e2a1a?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "25511e0c-bbe0-42ac-af48-0a3b38741d85",
+      "title": "Data Scientist, Epic Cosmos Data Architect",
+      "company": "UT Southwestern Medical Center",
+      "companyDomain": "utsouthwestern.edu",
+      "location": "Dallas, Texas",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2027-01-01T13:03:02.000Z",
+      "firstIndexedAt": "2027-01-02T02:33:25.164Z",
+      "url": "https://www.dreamworkhq.com/job/25511e0c-bbe0-42ac-af48-0a3b38741d85?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "e4c5dce1-f93c-491d-ad81-43cf3e682121",
+      "title": "Data Engineer I",
+      "company": "Northwestern Mutual",
+      "companyDomain": "northwesternmutual.com",
+      "location": "Milwaukee, WI Corporate",
+      "remoteType": "hybrid",
+      "salaryMin": 83200,
+      "salaryMax": 124800,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2027-01-01T03:05:21.000Z",
+      "firstIndexedAt": "2027-01-02T02:32:50.208Z",
+      "url": "https://www.dreamworkhq.com/job/e4c5dce1-f93c-491d-ad81-43cf3e682121?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "f1702817-afea-4ca8-8628-a760ffb66b12",
+      "title": "Software Engineer Associate",
+      "company": "SAIC",
+      "companyDomain": "saic.com",
+      "location": "Houston, TX, United States",
+      "remoteType": "hybrid",
+      "salaryMin": 40001,
+      "salaryMax": 80000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2027-01-01T18:44:09.000Z",
+      "firstIndexedAt": "2027-01-02T02:32:42.373Z",
+      "url": "https://www.dreamworkhq.com/job/f1702817-afea-4ca8-8628-a760ffb66b12?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "2f32bbca-09f8-427a-90f7-ac1aaf7fd4b2",
+      "title": "IT Data Engineer I (AI/LLM)",
+      "company": "Aflac",
+      "companyDomain": "aflac.com",
+      "location": null,
+      "remoteType": "hybrid",
+      "salaryMin": 71000,
+      "salaryMax": 90000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "ai_explicit",
+      "postedAt": null,
+      "firstIndexedAt": "2027-01-02T00:47:16.674Z",
+      "url": "https://www.dreamworkhq.com/job/2f32bbca-09f8-427a-90f7-ac1aaf7fd4b2?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "8ab36201-30e5-4c53-9e5f-0d1836c6b43a",
+      "title": "Systems Engineer I",
+      "company": "Aflac",
+      "companyDomain": "aflac.com",
+      "location": null,
+      "remoteType": "hybrid",
+      "salaryMin": 62000,
+      "salaryMax": 90000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": null,
+      "firstIndexedAt": "2027-01-02T00:47:16.674Z",
+      "url": "https://www.dreamworkhq.com/job/8ab36201-30e5-4c53-9e5f-0d1836c6b43a?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "eeb31c4b-d942-4776-8c45-b4c7a10f0cd7",
+      "title": "Test Engineering Technician I",
+      "company": "Schweitzer Engineering Laboratories",
+      "companyDomain": "selinc.com",
+      "location": "Washington - Pullman",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": null,
+      "firstIndexedAt": "2027-01-01T23:47:48.867Z",
+      "url": "https://www.dreamworkhq.com/job/eeb31c4b-d942-4776-8c45-b4c7a10f0cd7?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "688ebbdc-b80c-4735-8d8f-51df8d91d86f",
+      "title": "Test Engineering Technician (Swing Shift)",
+      "company": "Schweitzer Engineering Laboratories",
+      "companyDomain": "selinc.com",
+      "location": "Idaho - Nampa",
+      "remoteType": "onsite",
+      "salaryMin": 64480,
+      "salaryMax": 95680,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": null,
+      "firstIndexedAt": "2027-01-01T23:47:44.531Z",
+      "url": "https://www.dreamworkhq.com/job/688ebbdc-b80c-4735-8d8f-51df8d91d86f?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "3fd9b7f1-298b-4106-9027-e86cc91c2b86",
+      "title": "Test Engineering Technician I - Swing Shift",
+      "company": "Schweitzer Engineering Laboratories",
+      "companyDomain": "selinc.com",
+      "location": "Indiana - West Lafayette",
+      "remoteType": "onsite",
+      "salaryMin": 64480,
+      "salaryMax": 95680,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-11T23:47:20.613Z",
+      "firstIndexedAt": "2027-01-01T23:47:42.121Z",
+      "url": "https://www.dreamworkhq.com/job/3fd9b7f1-298b-4106-9027-e86cc91c2b86?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "4eb42801-361b-45b3-86b3-63ab8d5b196d",
+      "title": "Firmware Engineer - AI",
+      "company": "Schweitzer Engineering Laboratories",
+      "companyDomain": "selinc.com",
+      "location": "Washington - Pullman",
+      "remoteType": "onsite",
+      "salaryMin": 89000,
+      "salaryMax": 134100,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "ai_explicit",
+      "postedAt": null,
+      "firstIndexedAt": "2027-01-01T22:36:28.700Z",
+      "url": "https://www.dreamworkhq.com/job/4eb42801-361b-45b3-86b3-63ab8d5b196d?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "cf1e5011-17c0-4dba-94e9-08278d6ec2e0",
+      "title": "April 2027 - Leap Software Engineer",
+      "company": "Fidelity",
+      "companyDomain": "fidelity.com",
+      "location": "Westlake, TX; Boston, MA; Durham, NC; Merrimack, NH",
+      "remoteType": "hybrid",
+      "salaryMin": 55000,
+      "salaryMax": 134000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": null,
+      "firstIndexedAt": "2027-01-01T19:55:05.627Z",
+      "url": "https://www.dreamworkhq.com/job/cf1e5011-17c0-4dba-94e9-08278d6ec2e0?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
     {
       "id": "213eadc4-6f5a-466d-9d4c-5e3cc617220f",
       "title": "IT Security Analyst",
@@ -15,7 +630,7 @@
       "salaryMax": 85490,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-31T17:40:36.042Z",
+      "postedAt": "2027-01-01T07:17:13.843Z",
       "firstIndexedAt": "2027-01-01T17:40:46.708Z",
       "url": "https://www.dreamworkhq.com/job/213eadc4-6f5a-466d-9d4c-5e3cc617220f?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -60,7 +675,7 @@
       "salaryMax": 105102,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-15T09:18:51.952Z",
+      "postedAt": "2026-12-15T21:31:28.658Z",
       "firstIndexedAt": "2027-01-01T06:45:14.660Z",
       "url": "https://www.dreamworkhq.com/job/00aaf509-2503-4ce9-92b6-be975eed779f?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -515,21 +1130,6 @@
       "url": "https://www.dreamworkhq.com/job/69bc1ec8-9780-4d1d-86dd-11cd8f13fcb7?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
-      "id": "18066603-3c64-4203-8d5f-0de3bae26940",
-      "title": "Software Engineer Associate",
-      "company": "SAIC",
-      "companyDomain": "saic.com",
-      "location": "Houston, TX, United States",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-31T21:39:29.000Z",
-      "firstIndexedAt": "2027-01-01T02:31:59.024Z",
-      "url": "https://www.dreamworkhq.com/job/18066603-3c64-4203-8d5f-0de3bae26940?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
       "id": "da2f86ef-3ce3-447a-9add-4a3614fe7929",
       "title": "2027 New Grad | AI Software Engineer (Chicago)",
       "company": "Loop",
@@ -575,21 +1175,6 @@
       "url": "https://www.dreamworkhq.com/job/be1f5638-d779-4491-b044-dff711de5179?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
-      "id": "407a289e-e246-4dd9-950a-e2593798d5fa",
-      "title": "Data Engineer I",
-      "company": "Northwestern Mutual",
-      "companyDomain": "northwesternmutual.com",
-      "location": "Milwaukee, WI Corporate",
-      "remoteType": "hybrid",
-      "salaryMin": 75600,
-      "salaryMax": 113400,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-31T17:35:10.272Z",
-      "firstIndexedAt": "2027-01-01T01:15:28.653Z",
-      "url": "https://www.dreamworkhq.com/job/407a289e-e246-4dd9-950a-e2593798d5fa?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
       "id": "fdf75100-7e1b-46ab-bac8-0dc57ba618af",
       "title": "Real Time Systems Engineer I",
       "company": "NYPA",
@@ -618,21 +1203,6 @@
       "postedAt": null,
       "firstIndexedAt": "2027-01-01T01:00:46.613Z",
       "url": "https://www.dreamworkhq.com/job/cb8ba279-7c32-44a5-b440-43915fbc0eca?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
-      "id": "c6319f1c-24f9-4413-8a45-f2f59e6158ae",
-      "title": "Cloud Engineer",
-      "company": "Parsons Corporation",
-      "companyDomain": "parsons.com",
-      "location": "US - MD (Field Location)",
-      "remoteType": "onsite",
-      "salaryMin": 134100,
-      "salaryMax": 241400,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2027-01-01T00:52:21.477Z",
-      "firstIndexedAt": "2027-01-01T00:52:24.721Z",
-      "url": "https://www.dreamworkhq.com/job/c6319f1c-24f9-4413-8a45-f2f59e6158ae?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
       "id": "88b54e80-45bd-44c5-ba41-8ed51f53708c",
@@ -705,7 +1275,7 @@
       "salaryMax": 83200,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-31T13:54:44.966Z",
+      "postedAt": "2026-12-31T14:25:29.256Z",
       "firstIndexedAt": "2026-12-31T17:26:39.080Z",
       "url": "https://www.dreamworkhq.com/job/7be2079f-5a4b-4458-b49a-d643836dc3e7?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -738,21 +1308,6 @@
       "postedAt": "2026-12-16T00:00:00.000Z",
       "firstIndexedAt": "2026-12-31T16:47:57.397Z",
       "url": "https://www.dreamworkhq.com/job/4acf0df0-ca9b-41ff-9f85-81a374ad26e3?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
-      "id": "f23840d0-6032-4d28-896b-7209ec99b16e",
-      "title": "Data Scientist I",
-      "company": "Centene",
-      "companyDomain": "centene.com",
-      "location": "Remote-MO; Remote-AZ; Remote-MI; Remote-FL; Remote-NC (+2 more)",
-      "remoteType": "remote",
-      "salaryMin": 70100,
-      "salaryMax": 126200,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-31T16:22:15.837Z",
-      "firstIndexedAt": "2026-12-31T16:22:16.384Z",
-      "url": "https://www.dreamworkhq.com/job/f23840d0-6032-4d28-896b-7209ec99b16e?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
       "id": "a984e3f1-2ac9-4ef1-8535-b0788a5cab4d",
@@ -1035,7 +1590,7 @@
       "salaryMax": 67392,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-30T13:54:44.966Z",
+      "postedAt": "2026-12-30T14:25:46.570Z",
       "firstIndexedAt": "2026-12-31T07:26:43.233Z",
       "url": "https://www.dreamworkhq.com/job/3cc99038-bba1-4ff1-873f-03a32128fbdc?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -1065,7 +1620,7 @@
       "salaryMax": 61337,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-29T14:49:53.876Z",
+      "postedAt": "2026-12-29T15:02:05.593Z",
       "firstIndexedAt": "2026-12-31T06:53:15.401Z",
       "url": "https://www.dreamworkhq.com/job/113a792f-ef6d-4864-b5d0-6e9392149a24?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -1080,7 +1635,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-16T22:28:55.707Z",
+      "postedAt": "2026-12-16T22:31:16.950Z",
       "firstIndexedAt": "2026-12-31T06:53:05.368Z",
       "url": "https://www.dreamworkhq.com/job/4274491c-ce47-403e-b2d8-875fcbbbd8e1?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -1125,7 +1680,7 @@
       "salaryMax": 125184,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-30T12:32:04.557Z",
+      "postedAt": "2026-12-30T13:02:23.867Z",
       "firstIndexedAt": "2026-12-31T04:50:26.089Z",
       "url": "https://www.dreamworkhq.com/job/f184892f-7cd9-480e-961d-d5cbb72c2abd?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -1140,7 +1695,7 @@
       "salaryMax": 92000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-29T19:59:10.148Z",
+      "postedAt": "2026-12-29T20:09:34.459Z",
       "firstIndexedAt": "2026-12-31T04:49:36.154Z",
       "url": "https://www.dreamworkhq.com/job/2342adcd-e19b-4a1d-b4f5-69dbd5c78db2?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -1200,7 +1755,7 @@
       "salaryMax": 108000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-07T18:33:49.484Z",
+      "postedAt": "2026-12-07T18:59:05.607Z",
       "firstIndexedAt": "2026-12-31T03:06:38.777Z",
       "url": "https://www.dreamworkhq.com/job/67d40148-e436-4c8b-9b22-78197e54b486?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -1215,7 +1770,7 @@
       "salaryMax": 144488,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-21T12:23:38.990Z",
+      "postedAt": "2026-12-21T14:01:24.544Z",
       "firstIndexedAt": "2026-12-31T03:04:45.887Z",
       "url": "https://www.dreamworkhq.com/job/12eb05de-90f2-42ee-ba96-324df637f07a?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -1248,21 +1803,6 @@
       "postedAt": "2026-12-30T10:02:20.000Z",
       "firstIndexedAt": "2026-12-31T02:57:45.070Z",
       "url": "https://www.dreamworkhq.com/job/b934e24e-3720-4dae-b27b-79d31005bcae?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
-      "id": "f7657a9e-5baa-4298-adab-b20b6ec54800",
-      "title": "Cloud Solution Architecture IC2",
-      "company": "Microsoft",
-      "companyDomain": "microsoft.com",
-      "location": "De, Delaware, United States",
-      "remoteType": null,
-      "salaryMin": 62000,
-      "salaryMax": 100000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-30T05:22:41.000Z",
-      "firstIndexedAt": "2026-12-31T02:57:26.340Z",
-      "url": "https://www.dreamworkhq.com/job/f7657a9e-5baa-4298-adab-b20b6ec54800?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
       "id": "b990a92d-34ad-4bf3-87f9-8820bd951dcc",
@@ -1305,7 +1845,7 @@
       "salaryMax": 99173,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T11:39:43.014Z",
+      "postedAt": "2026-12-03T23:46:20.920Z",
       "firstIndexedAt": "2026-12-31T02:47:14.410Z",
       "url": "https://www.dreamworkhq.com/job/bd4d2b58-9a17-4d3b-aa66-989ad3dd447e?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -1338,21 +1878,6 @@
       "postedAt": "2026-12-30T07:12:26.000Z",
       "firstIndexedAt": "2026-12-31T02:40:52.930Z",
       "url": "https://www.dreamworkhq.com/job/1002b05e-4a10-4fdd-bc86-bcdd612ae0f0?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
-      "id": "44b283ba-917a-4fec-a48b-58d94e23a9b4",
-      "title": "Remote | Software Engineer, Data Platforms — $200,000–$280,000/year",
-      "company": "24-Mag",
-      "companyDomain": "24-mag.com",
-      "location": "New York, New York, United States",
-      "remoteType": "remote",
-      "salaryMin": 120000,
-      "salaryMax": 160000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_enabled",
-      "postedAt": "2026-12-30T12:05:18.000Z",
-      "firstIndexedAt": "2026-12-31T02:40:31.291Z",
-      "url": "https://www.dreamworkhq.com/job/44b283ba-917a-4fec-a48b-58d94e23a9b4?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
       "id": "181c1f59-bb90-426e-9e86-fa37a71ccdbc",
@@ -1965,7 +2490,7 @@
       "salaryMax": 47840,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-02T17:09:49.394Z",
+      "postedAt": "2026-12-03T06:35:25.283Z",
       "firstIndexedAt": "2026-12-30T16:49:19.882Z",
       "url": "https://www.dreamworkhq.com/job/8baa21ef-c0c5-4853-8676-8e304efe04f1?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -1980,7 +2505,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-22T17:09:49.393Z",
+      "postedAt": "2026-12-23T06:35:25.282Z",
       "firstIndexedAt": "2026-12-30T16:49:06.533Z",
       "url": "https://www.dreamworkhq.com/job/23a6c822-bcc4-4d75-83a3-d927fa170f51?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -2570,21 +3095,6 @@
       "url": "https://www.dreamworkhq.com/job/85e4e3a4-6b43-4968-be72-ddc1961f0d47?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
-      "id": "01e88ddd-91f0-4ccc-92fc-2698c16207d0",
-      "title": "University, Systems Engineer",
-      "company": "Booz Allen Hamilton",
-      "companyDomain": "boozallen.com",
-      "location": "USA, VA, McLean (8285 Greensboro Dr, Booz)",
-      "remoteType": "hybrid",
-      "salaryMin": 53000,
-      "salaryMax": 108000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-29T16:11:28.000Z",
-      "firstIndexedAt": "2026-12-30T02:37:01.708Z",
-      "url": "https://www.dreamworkhq.com/job/01e88ddd-91f0-4ccc-92fc-2698c16207d0?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
       "id": "aed638b6-2c7b-4bbb-8bf6-697ed2bdba2e",
       "title": "Computer Specialist (Software) I",
       "company": "Metropolitan Transportation Authority",
@@ -2820,7 +3330,7 @@
       "salaryMax": 105793,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-29T18:10:31.142Z",
+      "postedAt": "2026-12-30T06:17:56.155Z",
       "firstIndexedAt": "2026-12-29T21:35:21.247Z",
       "url": "https://www.dreamworkhq.com/job/27cb4d65-0a6e-4d29-af11-ca2d25042903?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -2865,7 +3375,7 @@
       "salaryMax": 118860,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-30T07:17:04.395Z",
+      "postedAt": "2026-12-29T19:33:52.084Z",
       "firstIndexedAt": "2026-12-29T19:30:03.697Z",
       "url": "https://www.dreamworkhq.com/job/31ac5219-9cb9-462e-9e0a-d5fa5ae84b1a?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -2880,7 +3390,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-29T10:43:41.278Z",
+      "postedAt": "2026-12-29T15:47:23.654Z",
       "firstIndexedAt": "2026-12-29T17:37:47.053Z",
       "url": "https://www.dreamworkhq.com/job/f594b86b-0729-4e05-a91e-f6dbaf06a750?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -3165,7 +3675,7 @@
       "salaryMax": 157300,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-29T03:03:22.580Z",
+      "postedAt": "2026-12-29T03:17:16.241Z",
       "firstIndexedAt": "2026-12-28T21:26:52.503Z",
       "url": "https://www.dreamworkhq.com/job/4047e42d-2435-4514-8add-882002c7653e?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -3195,7 +3705,7 @@
       "salaryMax": 166650,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T10:43:40.125Z",
+      "postedAt": "2026-12-03T13:28:14.664Z",
       "firstIndexedAt": "2026-12-28T00:47:20.150Z",
       "url": "https://www.dreamworkhq.com/job/43230ffd-2a75-4bb2-b3b3-85cc4c33d6a0?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -3210,7 +3720,7 @@
       "salaryMax": 126225,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T10:43:40.927Z",
+      "postedAt": "2026-12-08T13:28:14.663Z",
       "firstIndexedAt": "2026-12-28T00:47:18.778Z",
       "url": "https://www.dreamworkhq.com/job/340f276c-5619-47f3-9477-185a997e1ebb?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -3225,7 +3735,7 @@
       "salaryMax": 126225,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T10:43:40.927Z",
+      "postedAt": "2026-12-08T13:28:14.663Z",
       "firstIndexedAt": "2026-12-28T00:47:18.778Z",
       "url": "https://www.dreamworkhq.com/job/ed7e83bd-16bc-44dd-a205-a09b31219b33?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -3240,7 +3750,7 @@
       "salaryMax": 166650,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T10:43:40.927Z",
+      "postedAt": "2026-12-10T13:28:14.663Z",
       "firstIndexedAt": "2026-12-28T00:47:17.413Z",
       "url": "https://www.dreamworkhq.com/job/85f0d3b4-2ab2-4501-9889-0d044831fe26?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -3273,21 +3783,6 @@
       "postedAt": "2026-12-18T15:35:33.000Z",
       "firstIndexedAt": "2026-12-27T02:31:56.124Z",
       "url": "https://www.dreamworkhq.com/job/ac0e6a4e-cc76-470a-99f5-15a2f885a261?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
-      "id": "c656a997-b8bd-42bf-b743-a9d3309f5ff4",
-      "title": "Software Engineer-Jr",
-      "company": "GD Information Technology",
-      "companyDomain": "gd-its.com",
-      "location": "USA FL Tampa - Customer Proprietary (FLC154)",
-      "remoteType": "onsite",
-      "salaryMin": 72250,
-      "salaryMax": 97750,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-26T06:17:27.000Z",
-      "firstIndexedAt": "2026-12-27T02:31:26.415Z",
-      "url": "https://www.dreamworkhq.com/job/c656a997-b8bd-42bf-b743-a9d3309f5ff4?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
       "id": "7004105b-07e4-4a5e-9092-13913cf2e5de",
@@ -3590,36 +4085,6 @@
       "url": "https://www.dreamworkhq.com/job/ed768e64-d527-4d8d-9bc7-265dce58f09e?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
-      "id": "721c5fca-ab70-414a-a773-ff6b430be191",
-      "title": "Data Analyst I",
-      "company": "CNI",
-      "companyDomain": "chickasaw.com",
-      "location": "Remote",
-      "remoteType": "remote",
-      "salaryMin": 53600,
-      "salaryMax": 110000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-24T08:06:58.769Z",
-      "firstIndexedAt": "2026-12-25T16:40:29.605Z",
-      "url": "https://www.dreamworkhq.com/job/721c5fca-ab70-414a-a773-ff6b430be191?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
-      "id": "73c31670-2d67-445b-bf15-78bd9fb10c14",
-      "title": "Statistical Data Analyst",
-      "company": "University of South Florida",
-      "companyDomain": "usf.edu",
-      "location": "Tampa, FL, United States",
-      "remoteType": "onsite",
-      "salaryMin": 65000,
-      "salaryMax": 65000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-18T20:40:21.000Z",
-      "firstIndexedAt": "2026-12-25T16:01:51.232Z",
-      "url": "https://www.dreamworkhq.com/job/73c31670-2d67-445b-bf15-78bd9fb10c14?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
       "id": "8b6f41ae-4bc9-4f57-b2d1-c532ace5766c",
       "title": "Full Stack Software Engineer I, Partner Portal & Admin",
       "company": "Axon",
@@ -3843,21 +4308,6 @@
       "postedAt": "2026-12-24T06:54:24.000Z",
       "firstIndexedAt": "2026-12-25T02:37:08.854Z",
       "url": "https://www.dreamworkhq.com/job/1c20387d-ba16-440a-8038-e213735d8f24?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
-      "id": "a6c5cce0-7163-4af1-91d3-f886f9a70aaa",
-      "title": "Engineer I, Full-Stack Engineering",
-      "company": "Cencora",
-      "companyDomain": "cencora.com",
-      "location": "Remote, Pennsylvania",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-24T02:09:14.000Z",
-      "firstIndexedAt": "2026-12-25T02:36:40.282Z",
-      "url": "https://www.dreamworkhq.com/job/a6c5cce0-7163-4af1-91d3-f886f9a70aaa?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
       "id": "5190fe28-0065-4012-8232-3d1b259d2304",
@@ -4095,7 +4545,7 @@
       "salaryMax": 80000,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-24T07:33:26.631Z",
+      "postedAt": "2026-12-23T11:39:49.999Z",
       "firstIndexedAt": "2026-12-24T21:47:34.632Z",
       "url": "https://www.dreamworkhq.com/job/00275218-2eb8-4f1c-958d-9e092f73fb39?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -4110,7 +4560,7 @@
       "salaryMax": 80000,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-24T07:33:26.631Z",
+      "postedAt": "2026-12-23T11:39:49.999Z",
       "firstIndexedAt": "2026-12-24T21:47:34.632Z",
       "url": "https://www.dreamworkhq.com/job/f87fcb05-a172-4e0e-a612-24614ff90ef2?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -4245,7 +4695,7 @@
       "salaryMax": 97750,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-24T17:24:21.555Z",
+      "postedAt": "2026-12-24T13:28:13.732Z",
       "firstIndexedAt": "2026-12-24T10:20:14.388Z",
       "url": "https://www.dreamworkhq.com/job/1b3f92ab-23f9-4e10-b2fe-314071f5ec32?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -4325,21 +4775,6 @@
       "url": "https://www.dreamworkhq.com/job/aa0f0aa8-a6b7-49dc-a640-12176ac42d16?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
-      "id": "e676d6a8-1f34-4748-9cf1-77403d421b41",
-      "title": "Software Engineer I - Financial Crimes",
-      "company": "Frostbank",
-      "companyDomain": "frostbank.com",
-      "location": "San Antonio, TX - One Frost; Houston-Varies; Fort Worth-Varies; Dallas-Varies; Austin-Varies",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-24T06:39:24.413Z",
-      "firstIndexedAt": "2026-12-24T06:05:14.652Z",
-      "url": "https://www.dreamworkhq.com/job/e676d6a8-1f34-4748-9cf1-77403d421b41?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
       "id": "0029ee38-7b42-4e34-afd4-0558ff0f776c",
       "title": "SW Developer - Junior (Team 09)",
       "company": "Amentum",
@@ -4350,7 +4785,7 @@
       "salaryMax": 120000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-23T18:26:15.750Z",
+      "postedAt": "2026-12-23T11:59:50.786Z",
       "firstIndexedAt": "2026-12-24T04:42:45.613Z",
       "url": "https://www.dreamworkhq.com/job/0029ee38-7b42-4e34-afd4-0558ff0f776c?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -4365,7 +4800,7 @@
       "salaryMax": 130000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-23T18:26:09.350Z",
+      "postedAt": "2026-12-23T11:59:50.786Z",
       "firstIndexedAt": "2026-12-24T04:42:45.613Z",
       "url": "https://www.dreamworkhq.com/job/4f8e2881-c1cd-4773-8378-cda9f7048d27?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -4395,7 +4830,7 @@
       "salaryMax": 131100,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-24T05:10:19.590Z",
+      "postedAt": "2026-12-23T12:01:49.406Z",
       "firstIndexedAt": "2026-12-24T03:45:01.005Z",
       "url": "https://www.dreamworkhq.com/job/1383d14f-d229-4a0e-b53d-a47315496381?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -4410,7 +4845,7 @@
       "salaryMax": 119700,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-24T05:10:19.590Z",
+      "postedAt": "2026-12-23T12:01:49.406Z",
       "firstIndexedAt": "2026-12-24T03:45:01.005Z",
       "url": "https://www.dreamworkhq.com/job/165927ff-e6e9-4cec-9087-84630bb5454c?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -4425,7 +4860,7 @@
       "salaryMax": 108800,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-24T05:10:19.590Z",
+      "postedAt": "2026-12-23T12:01:49.406Z",
       "firstIndexedAt": "2026-12-24T03:45:01.005Z",
       "url": "https://www.dreamworkhq.com/job/1a7fbbe3-fce3-4b4e-b885-a4393b2238b4?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -4440,7 +4875,7 @@
       "salaryMax": 144200,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-24T05:10:19.590Z",
+      "postedAt": "2026-12-23T12:01:49.406Z",
       "firstIndexedAt": "2026-12-24T03:45:01.005Z",
       "url": "https://www.dreamworkhq.com/job/adca82f5-0f70-46ee-837b-6f1928cb7248?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -4455,7 +4890,7 @@
       "salaryMax": 119700,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-24T05:10:19.590Z",
+      "postedAt": "2026-12-23T12:01:49.406Z",
       "firstIndexedAt": "2026-12-24T03:45:01.005Z",
       "url": "https://www.dreamworkhq.com/job/ddad3c0f-f7ed-478f-8ed0-39616a616ca3?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -4955,21 +5390,6 @@
       "url": "https://www.dreamworkhq.com/job/8819f3c1-f794-44a2-8563-c43dde1799fd?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
-      "id": "fdebba92-d04a-43bb-84a5-c7e6932d2321",
-      "title": "*Epic MyChart Application Developer 6651514",
-      "company": "Accenture",
-      "companyDomain": "accenture.com",
-      "location": "GA - Atlanta",
-      "remoteType": "remote",
-      "salaryMin": 62400,
-      "salaryMax": 72800,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-24T06:25:42.243Z",
-      "firstIndexedAt": "2026-12-23T21:30:01.035Z",
-      "url": "https://www.dreamworkhq.com/job/fdebba92-d04a-43bb-84a5-c7e6932d2321?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
       "id": "23fde448-ccca-4880-ba00-42b0cba5731b",
       "title": "Associate Applications Developer",
       "company": "OSUCareers",
@@ -4995,7 +5415,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-23T15:18:47.786Z",
+      "postedAt": "2026-12-23T15:36:06.553Z",
       "firstIndexedAt": "2026-12-23T20:28:10.302Z",
       "url": "https://www.dreamworkhq.com/job/a006a99a-0356-40d3-aafa-96b14169d9ba?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -5015,21 +5435,6 @@
       "url": "https://www.dreamworkhq.com/job/43e0cd7e-e5fa-475f-972a-dcc2589a5f93?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
-      "id": "34390636-b9e6-4918-96fe-cb004525ca65",
-      "title": "GE Vernova Test Engineer",
-      "company": "GE Vernova",
-      "companyDomain": "gevernova.com",
-      "location": "Greenville",
-      "remoteType": "onsite",
-      "salaryMin": 76000,
-      "salaryMax": 114000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-23T23:13:21.901Z",
-      "firstIndexedAt": "2026-12-23T18:07:32.545Z",
-      "url": "https://www.dreamworkhq.com/job/34390636-b9e6-4918-96fe-cb004525ca65?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
       "id": "153f3ec4-e63a-4b76-bd7a-bb5bb7651387",
       "title": "Software Reverse Engineer / Vulnerability Researcher",
       "company": "Gdit",
@@ -5040,7 +5445,7 @@
       "salaryMax": 164450,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-28T17:24:21.555Z",
+      "postedAt": "2026-12-28T13:28:13.732Z",
       "firstIndexedAt": "2026-12-23T16:58:02.534Z",
       "url": "https://www.dreamworkhq.com/job/153f3ec4-e63a-4b76-bd7a-bb5bb7651387?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -5135,21 +5540,6 @@
       "url": "https://www.dreamworkhq.com/job/b1d7ef74-8a9c-4159-a427-b5a1d5bd4e31?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
-      "id": "eac9b10d-06b6-4be8-acda-ade30c53d596",
-      "title": "Industrial Security Analyst 1",
-      "company": "HII",
-      "companyDomain": "hii.com",
-      "location": null,
-      "remoteType": "onsite",
-      "salaryMin": 46192,
-      "salaryMax": 72000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-22T00:00:00.000Z",
-      "firstIndexedAt": "2026-12-23T14:30:55.945Z",
-      "url": "https://www.dreamworkhq.com/job/eac9b10d-06b6-4be8-acda-ade30c53d596?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
       "id": "a0c7d597-1281-4586-9741-a4cb6652352f",
       "title": "Software Engineer I",
       "company": "SEI Global Services",
@@ -5160,7 +5550,7 @@
       "salaryMax": 85000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-22T03:16:13.257Z",
+      "postedAt": "2026-12-22T03:31:23.081Z",
       "firstIndexedAt": "2026-12-23T14:15:02.211Z",
       "url": "https://www.dreamworkhq.com/job/a0c7d597-1281-4586-9741-a4cb6652352f?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -5265,7 +5655,7 @@
       "salaryMax": 107900,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-22T19:44:58.057Z",
+      "postedAt": "2026-12-22T20:03:13.630Z",
       "firstIndexedAt": "2026-12-23T11:32:26.207Z",
       "url": "https://www.dreamworkhq.com/job/27e703e3-150b-447e-b15a-2c8be653cc0a?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -5400,7 +5790,7 @@
       "salaryMax": 65000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-23T06:24:41.014Z",
+      "postedAt": "2026-12-23T06:43:14.042Z",
       "firstIndexedAt": "2026-12-23T03:46:55.774Z",
       "url": "https://www.dreamworkhq.com/job/90641e7b-330f-44e4-8c17-b31e4357a957?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -5478,6 +5868,21 @@
       "postedAt": "2026-12-22T18:13:23.552Z",
       "firstIndexedAt": "2026-12-23T03:13:37.577Z",
       "url": "https://www.dreamworkhq.com/job/f775f583-7485-44e3-9713-1469f44786e8?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "48d553f6-4c3e-4a3a-ba84-a2e58958b734",
+      "title": "Computer Associate (Software), Level I",
+      "company": "City of New York",
+      "companyDomain": "nyc.gov",
+      "location": "New York, NY",
+      "remoteType": "onsite",
+      "salaryMin": 100000,
+      "salaryMax": 125000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-22T17:17:56.000Z",
+      "firstIndexedAt": "2026-12-23T02:47:33.874Z",
+      "url": "https://www.dreamworkhq.com/job/48d553f6-4c3e-4a3a-ba84-a2e58958b734?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
       "id": "42ea6684-d255-403f-ab75-fda987c20132",
@@ -5760,7 +6165,7 @@
       "salaryMax": 102003,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-22T18:50:55.396Z",
+      "postedAt": "2026-12-22T10:29:21.131Z",
       "firstIndexedAt": "2026-12-23T02:10:37.515Z",
       "url": "https://www.dreamworkhq.com/job/bc1fba61-7058-491e-8e77-01f2585d543e?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -5861,9 +6266,9 @@
       "companyDomain": "nomura.com",
       "location": "United States",
       "remoteType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
+      "salaryMin": 72000,
+      "salaryMax": 85000,
+      "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
       "postedAt": "2026-11-10T00:00:00.000Z",
       "firstIndexedAt": "2026-12-23T01:31:23.011Z",
@@ -6120,7 +6525,7 @@
       "salaryMax": 133259,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-22T17:24:21.555Z",
+      "postedAt": "2026-12-22T13:28:13.732Z",
       "firstIndexedAt": "2026-12-23T00:38:22.915Z",
       "url": "https://www.dreamworkhq.com/job/ed1f27aa-0d02-45c0-9697-b135f87ac486?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -6165,7 +6570,7 @@
       "salaryMax": 115000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-22T16:40:37.223Z",
+      "postedAt": "2026-12-22T16:51:58.591Z",
       "firstIndexedAt": "2026-12-22T22:56:26.751Z",
       "url": "https://www.dreamworkhq.com/job/0836805c-5b8d-476a-ab87-84874b526e7f?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -6210,7 +6615,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-23T06:44:24.393Z",
+      "postedAt": "2026-12-22T11:10:02.352Z",
       "firstIndexedAt": "2026-12-22T22:28:23.184Z",
       "url": "https://www.dreamworkhq.com/job/0e452d98-6585-4859-a4eb-f6d05f1c0aa9?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -6270,7 +6675,7 @@
       "salaryMax": 203100,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-22T14:55:36.043Z",
+      "postedAt": "2026-12-22T16:33:27.057Z",
       "firstIndexedAt": "2026-12-22T21:55:35.951Z",
       "url": "https://www.dreamworkhq.com/job/dcd35370-381a-4616-b1b3-67c5cc110f01?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -6720,7 +7125,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-30T03:03:17.136Z",
+      "postedAt": "2026-12-30T03:17:16.241Z",
       "firstIndexedAt": "2026-12-22T18:56:53.916Z",
       "url": "https://www.dreamworkhq.com/job/c9e9c49b-9ad3-449c-adc5-66d50dd3b6f8?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -6735,7 +7140,7 @@
       "salaryMax": 106300,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2027-01-01T16:59:28.535Z",
+      "postedAt": "2027-01-01T12:13:00.285Z",
       "firstIndexedAt": "2026-12-22T18:50:16.638Z",
       "url": "https://www.dreamworkhq.com/job/309d67a6-65c9-41ff-bc5d-62c0f9c40cab?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -6765,7 +7170,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-23T04:56:10.936Z",
+      "postedAt": "2026-12-22T09:17:23.260Z",
       "firstIndexedAt": "2026-12-22T17:50:08.446Z",
       "url": "https://www.dreamworkhq.com/job/3b02ddf9-ee62-4ac4-b723-cab765386660?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -6795,7 +7200,7 @@
       "salaryMax": 155000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-22T18:26:15.750Z",
+      "postedAt": "2026-12-22T11:59:50.786Z",
       "firstIndexedAt": "2026-12-22T17:25:27.068Z",
       "url": "https://www.dreamworkhq.com/job/30e68b58-617d-47e3-aa1c-2fb9c6a8aa73?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -6810,7 +7215,7 @@
       "salaryMax": 100000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-22T18:26:15.750Z",
+      "postedAt": "2026-12-22T11:59:50.786Z",
       "firstIndexedAt": "2026-12-22T17:25:27.068Z",
       "url": "https://www.dreamworkhq.com/job/02364230-e1ce-46ee-a471-d715ce75c2de?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -6855,7 +7260,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-22T04:56:10.936Z",
+      "postedAt": "2026-12-21T09:17:23.260Z",
       "firstIndexedAt": "2026-12-22T16:22:29.285Z",
       "url": "https://www.dreamworkhq.com/job/4d647d9a-c70b-4f82-a796-5cf4e68e6070?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -6870,7 +7275,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-22T16:20:07.217Z",
+      "postedAt": "2026-12-22T17:06:48.165Z",
       "firstIndexedAt": "2026-12-22T15:37:29.183Z",
       "url": "https://www.dreamworkhq.com/job/bdf3c295-2dc9-405f-b868-e2cbec2a26dc?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -7020,7 +7425,7 @@
       "salaryMax": 110000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-21T18:26:15.750Z",
+      "postedAt": "2026-12-21T11:59:50.786Z",
       "firstIndexedAt": "2026-12-22T01:15:26.788Z",
       "url": "https://www.dreamworkhq.com/job/5f7dddc2-57e3-497d-82f0-d7864303f97a?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -7035,7 +7440,7 @@
       "salaryMax": 110000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-21T18:26:15.750Z",
+      "postedAt": "2026-12-21T11:59:50.786Z",
       "firstIndexedAt": "2026-12-22T01:15:26.788Z",
       "url": "https://www.dreamworkhq.com/job/4858b422-57e8-4ef7-911f-d83e9ef38b34?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -7530,7 +7935,7 @@
       "salaryMax": 114837,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-22T18:31:42.413Z",
+      "postedAt": "2026-12-23T06:48:25.298Z",
       "firstIndexedAt": "2026-12-21T21:20:47.573Z",
       "url": "https://www.dreamworkhq.com/job/11006628-aa9a-483c-87a5-93e8543dd24e?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -7575,7 +7980,7 @@
       "salaryMax": 143750,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-21T17:24:21.555Z",
+      "postedAt": "2026-12-21T13:28:13.732Z",
       "firstIndexedAt": "2026-12-21T20:17:33.675Z",
       "url": "https://www.dreamworkhq.com/job/d941853c-90bc-4571-9d6e-ec0bd4e6241f?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -7590,7 +7995,7 @@
       "salaryMax": 110654,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-21T17:24:21.555Z",
+      "postedAt": "2026-12-21T13:28:13.732Z",
       "firstIndexedAt": "2026-12-21T20:17:33.675Z",
       "url": "https://www.dreamworkhq.com/job/1e96f610-14bb-494c-a18c-50228e7f782f?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -7605,7 +8010,7 @@
       "salaryMax": 148000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-21T12:58:28.138Z",
+      "postedAt": "2026-12-21T13:16:32.311Z",
       "firstIndexedAt": "2026-12-21T18:50:46.659Z",
       "url": "https://www.dreamworkhq.com/job/f99f3597-8e7c-4ee1-af12-5598f5517690?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -7740,7 +8145,7 @@
       "salaryMax": 146654,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-20T17:24:21.555Z",
+      "postedAt": "2026-12-20T13:28:13.732Z",
       "firstIndexedAt": "2026-12-20T18:21:30.073Z",
       "url": "https://www.dreamworkhq.com/job/d4990295-fd2b-43cb-bb69-5c937349d040?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -7755,7 +8160,7 @@
       "salaryMax": 95534,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-22T17:24:21.555Z",
+      "postedAt": "2026-12-22T13:28:13.732Z",
       "firstIndexedAt": "2026-12-20T18:21:30.073Z",
       "url": "https://www.dreamworkhq.com/job/6fa39a06-891e-4289-a0b9-63e8a7906f2a?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -7770,7 +8175,7 @@
       "salaryMax": 78000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-20T09:27:59.845Z",
+      "postedAt": "2026-12-20T09:33:45.535Z",
       "firstIndexedAt": "2026-12-20T15:59:53.456Z",
       "url": "https://www.dreamworkhq.com/job/4b74acb9-dbfb-4d36-bd4a-05e6158c64e3?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -7785,7 +8190,7 @@
       "salaryMax": 106000,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-18T18:50:12.956Z",
+      "postedAt": "2026-12-18T19:16:36.503Z",
       "firstIndexedAt": "2026-12-20T15:10:17.481Z",
       "url": "https://www.dreamworkhq.com/job/4aac81d6-b1d2-4ac5-8b97-0146c5ea1220?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -7970,21 +8375,6 @@
       "url": "https://www.dreamworkhq.com/job/44b9574f-aa7f-4b7a-a6ac-f3b8b7cb15d6?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
-      "id": "9ab7c0c0-52f6-4356-bedf-61826dc505a3",
-      "title": "AI Engineer Associate",
-      "company": "GD Information Technology",
-      "companyDomain": "gd-its.com",
-      "location": "USA VA Falls Church - 3150 Fairview Park Dr (VAS095)",
-      "remoteType": "hybrid",
-      "salaryMin": 95534,
-      "salaryMax": 95534,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-19T21:11:10.000Z",
-      "firstIndexedAt": "2026-12-20T02:39:15.253Z",
-      "url": "https://www.dreamworkhq.com/job/9ab7c0c0-52f6-4356-bedf-61826dc505a3?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
       "id": "cfd7a6df-a33d-4c6d-bf79-203463cc2bf5",
       "title": "Junior Data Analyst",
       "company": "Fortegra",
@@ -8070,7 +8460,7 @@
       "salaryMax": 110000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-18T17:01:54.704Z",
+      "postedAt": "2026-12-18T17:18:06.591Z",
       "firstIndexedAt": "2026-12-20T00:20:14.541Z",
       "url": "https://www.dreamworkhq.com/job/173dd74a-b0ed-430c-8223-8f68fade8d8d?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -8115,7 +8505,7 @@
       "salaryMax": 124200,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-19T15:53:36.166Z",
+      "postedAt": "2026-12-20T04:06:22.072Z",
       "firstIndexedAt": "2026-12-19T20:12:08.196Z",
       "url": "https://www.dreamworkhq.com/job/adcba13d-5780-42ed-8ff1-3ba9d89ead38?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -8295,7 +8685,7 @@
       "salaryMax": 122200,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-18T11:02:46.210Z",
+      "postedAt": "2026-12-18T12:15:04.275Z",
       "firstIndexedAt": "2026-12-19T07:02:43.135Z",
       "url": "https://www.dreamworkhq.com/job/5c150b20-dcc1-4e27-8ae4-d5e468285925?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -8520,7 +8910,7 @@
       "salaryMax": 116000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-18T09:27:59.845Z",
+      "postedAt": "2026-12-18T09:33:45.535Z",
       "firstIndexedAt": "2026-12-19T03:38:39.828Z",
       "url": "https://www.dreamworkhq.com/job/0b33211a-779d-4f3e-9127-048ffedb470f?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -8535,7 +8925,7 @@
       "salaryMax": 100000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-18T18:25:54.672Z",
+      "postedAt": "2026-12-18T11:59:50.786Z",
       "firstIndexedAt": "2026-12-19T03:08:47.608Z",
       "url": "https://www.dreamworkhq.com/job/ed32c770-bb64-4007-ad39-cb76bc8c0336?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -8840,21 +9230,6 @@
       "url": "https://www.dreamworkhq.com/job/1a08fa11-7f4e-4683-a349-5ad634eeb95f?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
-      "id": "07a53528-9e25-4ed1-be98-9db42fe10b3e",
-      "title": "Data Engineer I (AWS, Python, GenAI)",
-      "company": "Travelers",
-      "companyDomain": "travelers.com",
-      "location": "Hartford - Tower",
-      "remoteType": null,
-      "salaryMin": 112000,
-      "salaryMax": 184800,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-18T19:03:28.000Z",
-      "firstIndexedAt": "2026-12-19T02:32:59.821Z",
-      "url": "https://www.dreamworkhq.com/job/07a53528-9e25-4ed1-be98-9db42fe10b3e?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
       "id": "6cef254a-345a-4132-807d-944ad38b5214",
       "title": "Software Engineer",
       "company": "Q2ebanking",
@@ -8895,7 +9270,7 @@
       "salaryMax": 154700,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-19T01:20:10.640Z",
+      "postedAt": "2026-12-18T16:33:05.981Z",
       "firstIndexedAt": "2026-12-19T01:09:32.203Z",
       "url": "https://www.dreamworkhq.com/job/90e4671a-c71e-451c-8c6e-866abcc919dc?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -8910,7 +9285,7 @@
       "salaryMax": 80000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-18T14:45:34.727Z",
+      "postedAt": "2026-12-18T15:07:27.366Z",
       "firstIndexedAt": "2026-12-19T00:32:28.255Z",
       "url": "https://www.dreamworkhq.com/job/f7addb89-b5c5-4e05-b047-79ace7f79484?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -9015,7 +9390,7 @@
       "salaryMax": 92430,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-18T15:53:36.166Z",
+      "postedAt": "2026-12-19T04:06:22.851Z",
       "firstIndexedAt": "2026-12-18T20:34:55.642Z",
       "url": "https://www.dreamworkhq.com/job/12796408-469b-4fa2-92e7-6d323cc59183?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -9030,7 +9405,7 @@
       "salaryMax": 124200,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-18T15:53:36.166Z",
+      "postedAt": "2026-12-19T04:06:22.851Z",
       "firstIndexedAt": "2026-12-18T20:34:55.642Z",
       "url": "https://www.dreamworkhq.com/job/a9956c6c-42a4-4417-892f-f2957f8b2091?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -9075,7 +9450,7 @@
       "salaryMax": 161500,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-18T18:50:55.396Z",
+      "postedAt": "2026-12-18T10:29:21.131Z",
       "firstIndexedAt": "2026-12-18T19:58:27.850Z",
       "url": "https://www.dreamworkhq.com/job/d1eecdf2-5215-48e7-a427-b1af93225b4b?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -9110,21 +9485,6 @@
       "url": "https://www.dreamworkhq.com/job/c1caf1b0-53c3-4a51-9717-04d9b9720b16?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
-      "id": "88086715-cfac-46f6-a10c-b6aa852ee92d",
-      "title": "Associate Data Engineer (Fabric, Power BI, SQL) – P&C Specialty Insurance",
-      "company": "Protective",
-      "companyDomain": "protective.com",
-      "location": "New York Metropolitan Area",
-      "remoteType": "remote",
-      "salaryMin": 70000,
-      "salaryMax": 110000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-16T21:53:18.813Z",
-      "firstIndexedAt": "2026-12-18T18:31:56.592Z",
-      "url": "https://www.dreamworkhq.com/job/88086715-cfac-46f6-a10c-b6aa852ee92d?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
       "id": "194599f0-bcfc-4c94-bd98-b13f64dc773a",
       "title": "Systems Engineer",
       "company": "OCLC Careers",
@@ -9150,7 +9510,7 @@
       "salaryMax": 125660,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-18T11:44:18.584Z",
+      "postedAt": "2026-12-19T00:03:11.201Z",
       "firstIndexedAt": "2026-12-18T17:48:36.795Z",
       "url": "https://www.dreamworkhq.com/job/7d6bbaa1-e30a-4000-a838-6507c12912a2?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -9165,7 +9525,7 @@
       "salaryMax": 146440,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-18T11:44:18.584Z",
+      "postedAt": "2026-12-19T00:03:12.271Z",
       "firstIndexedAt": "2026-12-18T17:48:36.795Z",
       "url": "https://www.dreamworkhq.com/job/998a2e0e-6b7c-4e0d-8455-4500d9fb1ecc?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -9245,51 +9605,6 @@
       "url": "https://www.dreamworkhq.com/job/3bd5de78-69e4-4343-8b6a-970acae4ccb0?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
-      "id": "be1bc4c1-d9a0-4131-a1cf-7fad659a92d1",
-      "title": "Software Engineer, Systems",
-      "company": "Meta",
-      "companyDomain": "meta.com",
-      "location": "Bellevue, WA",
-      "remoteType": "onsite",
-      "salaryMin": 231559,
-      "salaryMax": 250250,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": null,
-      "firstIndexedAt": "2026-12-18T11:54:13.722Z",
-      "url": "https://www.dreamworkhq.com/job/be1bc4c1-d9a0-4131-a1cf-7fad659a92d1?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
-      "id": "f5c16700-94db-4656-bc75-7aad77163c83",
-      "title": "Software Engineer, Machine Learning",
-      "company": "Meta",
-      "companyDomain": "meta.com",
-      "location": "Menlo Park, CA",
-      "remoteType": "onsite",
-      "salaryMin": 225027,
-      "salaryMax": 250250,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_first",
-      "postedAt": null,
-      "firstIndexedAt": "2026-12-18T11:54:13.722Z",
-      "url": "https://www.dreamworkhq.com/job/f5c16700-94db-4656-bc75-7aad77163c83?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
-      "id": "3855d080-c145-414a-a15d-478f14c3e5c7",
-      "title": "Software Engineer (Product)",
-      "company": "Meta",
-      "companyDomain": "meta.com",
-      "location": "New York, NY",
-      "remoteType": "onsite",
-      "salaryMin": 222950,
-      "salaryMax": 250250,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": null,
-      "firstIndexedAt": "2026-12-18T11:54:11.412Z",
-      "url": "https://www.dreamworkhq.com/job/3855d080-c145-414a-a15d-478f14c3e5c7?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
       "id": "4de70a01-10ce-4535-bf99-0b086bdd808c",
       "title": "Embedded Software Engineer",
       "company": "Johnson Controls",
@@ -9300,7 +9615,7 @@
       "salaryMax": 90000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-29T14:45:34.726Z",
+      "postedAt": "2026-12-29T15:07:27.366Z",
       "firstIndexedAt": "2026-12-18T10:15:45.900Z",
       "url": "https://www.dreamworkhq.com/job/4de70a01-10ce-4535-bf99-0b086bdd808c?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -9315,7 +9630,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-17T11:09:40.895Z",
+      "postedAt": "2026-12-17T12:29:53.005Z",
       "firstIndexedAt": "2026-12-18T06:00:56.768Z",
       "url": "https://www.dreamworkhq.com/job/23f6154d-850a-45bc-94ea-4e345a3101ba?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -9585,7 +9900,7 @@
       "salaryMax": 131100,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-18T05:10:19.591Z",
+      "postedAt": "2026-12-17T12:01:49.406Z",
       "firstIndexedAt": "2026-12-18T02:27:43.806Z",
       "url": "https://www.dreamworkhq.com/job/22ee5ad6-02c5-4ac5-acc0-a04af8d49f07?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -9630,7 +9945,7 @@
       "salaryMax": 134550,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-17T15:53:36.166Z",
+      "postedAt": "2026-12-18T04:06:22.851Z",
       "firstIndexedAt": "2026-12-18T01:15:36.767Z",
       "url": "https://www.dreamworkhq.com/job/54d5bc3f-07d3-46d3-8f30-83eb39ca4b3e?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -9705,7 +10020,7 @@
       "salaryMax": 115000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-17T18:26:15.750Z",
+      "postedAt": "2026-12-17T11:59:50.786Z",
       "firstIndexedAt": "2026-12-17T22:59:36.921Z",
       "url": "https://www.dreamworkhq.com/job/06e72b4c-fd57-40b9-a9a9-2e2824080b6a?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -9720,7 +10035,7 @@
       "salaryMax": 115000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-17T15:53:36.166Z",
+      "postedAt": "2026-12-18T04:06:22.851Z",
       "firstIndexedAt": "2026-12-17T22:46:07.570Z",
       "url": "https://www.dreamworkhq.com/job/2ccb6748-adab-4550-aa49-5e7fe441e407?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -9870,7 +10185,7 @@
       "salaryMax": 240710,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_enabled",
-      "postedAt": "2026-12-17T11:44:18.584Z",
+      "postedAt": "2026-12-18T00:03:12.271Z",
       "firstIndexedAt": "2026-12-17T20:52:15.524Z",
       "url": "https://www.dreamworkhq.com/job/78b22c55-a962-4091-a9ad-02e1cc441183?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -10110,7 +10425,7 @@
       "salaryMax": 180000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-16T18:26:15.750Z",
+      "postedAt": "2026-12-16T11:59:50.786Z",
       "firstIndexedAt": "2026-12-17T04:55:21.651Z",
       "url": "https://www.dreamworkhq.com/job/eb1b094d-0890-48e9-882c-6251ec8f893c?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -10170,7 +10485,7 @@
       "salaryMax": 105000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-17T15:39:33.040Z",
+      "postedAt": "2026-12-17T15:53:39.230Z",
       "firstIndexedAt": "2026-12-17T04:00:14.163Z",
       "url": "https://www.dreamworkhq.com/job/68523bb4-a45b-4f39-a653-00508206fdc6?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -10395,7 +10710,7 @@
       "salaryMax": 108800,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-17T05:10:19.592Z",
+      "postedAt": "2026-12-16T12:01:49.407Z",
       "firstIndexedAt": "2026-12-17T00:54:46.505Z",
       "url": "https://www.dreamworkhq.com/job/4349cc82-ba6d-4ab0-8bab-51435c4affd8?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -10440,7 +10755,7 @@
       "salaryMax": 109000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-21T19:12:34.061Z",
+      "postedAt": "2026-12-21T10:29:33.827Z",
       "firstIndexedAt": "2026-12-16T22:05:38.577Z",
       "url": "https://www.dreamworkhq.com/job/ec90813c-b69c-4331-a280-ea3ec41dbe1f?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -10455,7 +10770,7 @@
       "salaryMax": 107900,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_enabled",
-      "postedAt": "2026-12-16T19:44:58.057Z",
+      "postedAt": "2026-12-16T20:03:13.630Z",
       "firstIndexedAt": "2026-12-16T19:56:38.538Z",
       "url": "https://www.dreamworkhq.com/job/3221c6b0-09be-4d5e-a76e-e6b03471e735?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -10500,7 +10815,7 @@
       "salaryMax": 124200,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-16T15:14:20.772Z",
+      "postedAt": "2026-12-16T15:17:42.034Z",
       "firstIndexedAt": "2026-12-16T18:32:04.958Z",
       "url": "https://www.dreamworkhq.com/job/0bb683ab-e091-4ad8-980b-cf4733037375?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -10545,7 +10860,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-16T15:53:47.648Z",
+      "postedAt": "2026-12-16T11:10:02.354Z",
       "firstIndexedAt": "2026-12-16T18:09:11.116Z",
       "url": "https://www.dreamworkhq.com/job/a198e6a0-4a0f-40cb-817a-6bdf5e8b642d?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -10820,21 +11135,6 @@
       "url": "https://www.dreamworkhq.com/job/0d540345-80c7-406a-a8b0-cc906d500f72?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
-      "id": "f131b2ff-2d30-4b6c-ad1a-4853105e6ab8",
-      "title": "Embedded Software Engineer I",
-      "company": "Coats",
-      "companyDomain": "coats.com",
-      "location": "LaVergne, TN",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-15T19:33:24.000Z",
-      "firstIndexedAt": "2026-12-16T03:14:19.708Z",
-      "url": "https://www.dreamworkhq.com/job/f131b2ff-2d30-4b6c-ad1a-4853105e6ab8?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
       "id": "a0e7f8b4-9e53-4e88-bbd4-2c5e5d8dc3b1",
       "title": "Systems Integration/Test Engineer - CLEARANCE REQUIRED",
       "company": "Lockheed Martin",
@@ -10910,21 +11210,6 @@
       "url": "https://www.dreamworkhq.com/job/bdf4ffca-8d5e-458e-b0e3-09c30f764739?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
-      "id": "88068a20-c0d0-4745-8ad6-bc47ab195339",
-      "title": "Systems Engineer - E2",
-      "company": "Lockheed Martin",
-      "companyDomain": "lockheedmartin.com",
-      "location": "Littleton, CO",
-      "remoteType": "onsite",
-      "salaryMin": 79300,
-      "salaryMax": 147300,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-15T19:29:49.000Z",
-      "firstIndexedAt": "2026-12-16T03:02:10.448Z",
-      "url": "https://www.dreamworkhq.com/job/88068a20-c0d0-4745-8ad6-bc47ab195339?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
       "id": "2ed22282-b0ec-4271-b857-0b7b1d797834",
       "title": "Epic BI Developer",
       "company": "Menasha",
@@ -10938,21 +11223,6 @@
       "postedAt": "2026-12-15T13:18:09.000Z",
       "firstIndexedAt": "2026-12-16T02:42:14.510Z",
       "url": "https://www.dreamworkhq.com/job/2ed22282-b0ec-4271-b857-0b7b1d797834?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
-      "id": "6f9d2671-2bab-46ae-84ff-cb8a1886cd8a",
-      "title": "Systems Engineer Associate - Early Career",
-      "company": "Lockheed Martin",
-      "companyDomain": "lockheedmartin.com",
-      "location": "Liverpool, NY",
-      "remoteType": "onsite",
-      "salaryMin": 58200,
-      "salaryMax": 108200,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-15T21:50:09.000Z",
-      "firstIndexedAt": "2026-12-16T02:41:09.612Z",
-      "url": "https://www.dreamworkhq.com/job/6f9d2671-2bab-46ae-84ff-cb8a1886cd8a?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
       "id": "03bcba37-673c-4649-abf5-02db5a8b0577",
@@ -11115,7 +11385,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-15T06:38:46.749Z",
+      "postedAt": "2026-12-14T19:09:59.058Z",
       "firstIndexedAt": "2026-12-16T00:41:28.868Z",
       "url": "https://www.dreamworkhq.com/job/f7f73e7a-7982-463f-b45d-1827b04a8f21?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -11130,7 +11400,7 @@
       "salaryMax": 70000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-15T10:03:41.340Z",
+      "postedAt": "2026-12-15T10:34:59.148Z",
       "firstIndexedAt": "2026-12-16T00:39:37.161Z",
       "url": "https://www.dreamworkhq.com/job/c44a8abb-abd6-44eb-b1aa-b159d48ba335?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -11145,7 +11415,7 @@
       "salaryMax": 99400,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-15T14:09:15.894Z",
+      "postedAt": "2026-12-15T14:31:41.560Z",
       "firstIndexedAt": "2026-12-16T00:28:38.540Z",
       "url": "https://www.dreamworkhq.com/job/e5da86be-0bfb-483f-9294-f271c41fa445?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -11160,7 +11430,7 @@
       "salaryMax": 110000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-15T18:26:15.750Z",
+      "postedAt": "2026-12-15T11:59:50.786Z",
       "firstIndexedAt": "2026-12-15T23:51:06.604Z",
       "url": "https://www.dreamworkhq.com/job/65072add-10b3-4f21-afaa-6a1d3d524c41?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -11175,7 +11445,7 @@
       "salaryMax": 85147,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-15T18:26:15.750Z",
+      "postedAt": "2026-12-15T11:59:50.786Z",
       "firstIndexedAt": "2026-12-15T23:51:06.604Z",
       "url": "https://www.dreamworkhq.com/job/531d2574-e69d-4bd2-87d0-eca073a8c177?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -11283,21 +11553,6 @@
       "postedAt": "2026-12-15T19:50:55.000Z",
       "firstIndexedAt": "2026-12-15T20:46:35.692Z",
       "url": "https://www.dreamworkhq.com/job/a42df334-4d5d-44e5-b6f4-2806edfca5cb?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
-      "id": "4978c4f0-4ef5-4181-8ddd-9dd8a40b602a",
-      "title": "Entry-Level Java Developer",
-      "company": "SAIC",
-      "companyDomain": "saic.com",
-      "location": "Ashburn, VA, United States",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-14T14:55:19.000Z",
-      "firstIndexedAt": "2026-12-15T20:31:49.953Z",
-      "url": "https://www.dreamworkhq.com/job/4978c4f0-4ef5-4181-8ddd-9dd8a40b602a?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
       "id": "a3aa43da-766d-404d-962f-ef2b7a0361f6",
@@ -11460,7 +11715,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-15T11:19:49.860Z",
+      "postedAt": "2026-12-15T12:27:49.111Z",
       "firstIndexedAt": "2026-12-15T16:20:22.587Z",
       "url": "https://www.dreamworkhq.com/job/b0944ec9-0435-4aed-902d-b5a475a3920f?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -11475,7 +11730,7 @@
       "salaryMax": 95300,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-15T16:40:37.224Z",
+      "postedAt": "2026-12-15T16:51:58.591Z",
       "firstIndexedAt": "2026-12-15T16:16:08.946Z",
       "url": "https://www.dreamworkhq.com/job/3a7daef3-96d0-45ac-af0b-d24861260139?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -11610,7 +11865,7 @@
       "salaryMax": 109300,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-15T04:50:42.626Z",
+      "postedAt": "2026-12-15T05:03:08.052Z",
       "firstIndexedAt": "2026-12-15T13:06:18.810Z",
       "url": "https://www.dreamworkhq.com/job/21d954e4-e4fb-4496-b871-8fa0c245e3e2?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -11625,7 +11880,7 @@
       "salaryMax": 79000,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-16T04:50:42.626Z",
+      "postedAt": "2026-12-16T05:03:07.723Z",
       "firstIndexedAt": "2026-12-15T13:06:18.810Z",
       "url": "https://www.dreamworkhq.com/job/dd3c1611-7cfd-4dd3-a0ba-b9178226a6c8?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -11685,7 +11940,7 @@
       "salaryMax": 91811,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-14T18:50:55.396Z",
+      "postedAt": "2026-12-14T10:29:21.132Z",
       "firstIndexedAt": "2026-12-15T08:45:13.863Z",
       "url": "https://www.dreamworkhq.com/job/a670169c-7c4d-4c74-b109-48532d515255?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -11700,7 +11955,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-14T15:22:17.594Z",
+      "postedAt": "2026-12-14T15:42:11.916Z",
       "firstIndexedAt": "2026-12-15T06:59:45.216Z",
       "url": "https://www.dreamworkhq.com/job/2fd08224-290f-40d9-9331-92d19bbf2572?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -11715,7 +11970,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T18:26:15.751Z",
+      "postedAt": "2026-12-10T11:59:50.786Z",
       "firstIndexedAt": "2026-12-15T06:54:44.692Z",
       "url": "https://www.dreamworkhq.com/job/329eb6e3-a23c-430e-b256-77aa30ef92b7?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -11730,7 +11985,7 @@
       "salaryMax": 185000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-14T18:26:15.750Z",
+      "postedAt": "2026-12-14T11:59:50.786Z",
       "firstIndexedAt": "2026-12-15T06:54:41.561Z",
       "url": "https://www.dreamworkhq.com/job/5fc2326e-9231-4f7e-a127-a594e9d8af3b?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -11745,7 +12000,7 @@
       "salaryMax": 115000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-14T18:26:06.830Z",
+      "postedAt": "2026-12-14T11:59:50.786Z",
       "firstIndexedAt": "2026-12-15T06:54:41.561Z",
       "url": "https://www.dreamworkhq.com/job/597ecbf7-768f-4b46-8a8f-906b6001288a?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -11820,7 +12075,7 @@
       "salaryMax": 207160,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-14T11:09:40.895Z",
+      "postedAt": "2026-12-14T12:29:53.005Z",
       "firstIndexedAt": "2026-12-15T00:27:00.314Z",
       "url": "https://www.dreamworkhq.com/job/701e5bd5-99fb-4e3f-aa28-58467f371498?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -11865,7 +12120,7 @@
       "salaryMax": 129700,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-14T16:59:31.234Z",
+      "postedAt": "2026-12-14T12:13:00.286Z",
       "firstIndexedAt": "2026-12-14T20:16:16.330Z",
       "url": "https://www.dreamworkhq.com/job/af330a3b-6b31-4371-8f88-b9b726d14ad1?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -11925,7 +12180,7 @@
       "salaryMax": 113600,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-15T06:10:35.005Z",
+      "postedAt": "2026-12-15T06:35:49.023Z",
       "firstIndexedAt": "2026-12-14T18:21:17.369Z",
       "url": "https://www.dreamworkhq.com/job/722cd2b7-f749-4dc0-8f84-b40ff130023e?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -11940,7 +12195,7 @@
       "salaryMax": 113600,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-15T06:10:35.005Z",
+      "postedAt": "2026-12-15T06:35:49.023Z",
       "firstIndexedAt": "2026-12-14T18:21:17.369Z",
       "url": "https://www.dreamworkhq.com/job/938e6862-6f75-4c2b-a100-36041987be8c?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -12075,7 +12330,7 @@
       "salaryMax": 84049,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-12T00:32:49.624Z",
+      "postedAt": "2026-12-12T00:49:18.476Z",
       "firstIndexedAt": "2026-12-13T22:58:28.621Z",
       "url": "https://www.dreamworkhq.com/job/2cf27534-3cff-4ff5-9f62-4453c7c0bb08?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -12570,7 +12825,7 @@
       "salaryMax": 162700,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T16:59:31.234Z",
+      "postedAt": "2026-12-11T12:13:00.286Z",
       "firstIndexedAt": "2026-12-12T04:18:13.238Z",
       "url": "https://www.dreamworkhq.com/job/f30fdaa5-1f67-45d2-9ff6-ff4c327e9aa3?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -12585,7 +12840,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-11T21:06:15.851Z",
+      "postedAt": "2026-12-11T21:16:39.281Z",
       "firstIndexedAt": "2026-12-12T03:28:05.489Z",
       "url": "https://www.dreamworkhq.com/job/de140af1-dcba-4c67-a25e-68da1ecbf60d?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -12825,7 +13080,7 @@
       "salaryMax": 131100,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T05:10:19.592Z",
+      "postedAt": "2026-12-10T12:01:49.407Z",
       "firstIndexedAt": "2026-12-12T01:27:07.439Z",
       "url": "https://www.dreamworkhq.com/job/325730af-13d5-4e8f-8c62-ef0d64f43c9c?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -12840,7 +13095,7 @@
       "salaryMax": 131100,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T05:10:19.592Z",
+      "postedAt": "2026-12-10T12:01:49.407Z",
       "firstIndexedAt": "2026-12-12T01:27:07.439Z",
       "url": "https://www.dreamworkhq.com/job/66c95009-c0e7-4f70-8f81-5ef1ef9b8a30?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -12975,7 +13230,7 @@
       "salaryMax": 152000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T07:19:52.170Z",
+      "postedAt": "2026-12-08T12:37:43.480Z",
       "firstIndexedAt": "2026-12-11T19:23:17.791Z",
       "url": "https://www.dreamworkhq.com/job/f75d1490-907c-4181-aad1-614633196c96?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -12990,7 +13245,7 @@
       "salaryMax": 135000,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-22T14:45:34.327Z",
+      "postedAt": "2026-12-22T15:07:27.366Z",
       "firstIndexedAt": "2026-12-11T19:16:01.262Z",
       "url": "https://www.dreamworkhq.com/job/c6916b73-04b8-427c-8856-8f5c984b7415?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -13005,7 +13260,7 @@
       "salaryMax": 90000,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-14T14:45:34.727Z",
+      "postedAt": "2026-12-14T15:07:27.366Z",
       "firstIndexedAt": "2026-12-11T19:16:01.262Z",
       "url": "https://www.dreamworkhq.com/job/2f50eeaf-0001-413c-a5b6-140c5bf3224d?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -13410,7 +13665,7 @@
       "salaryMax": 111300,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T01:20:13.848Z",
+      "postedAt": "2026-12-10T16:33:07.880Z",
       "firstIndexedAt": "2026-12-10T18:43:12.440Z",
       "url": "https://www.dreamworkhq.com/job/08a887a7-ebfe-464f-b117-a5b83ca5d8e0?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -13740,24 +13995,9 @@
       "salaryMax": 124000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T06:10:35.006Z",
+      "postedAt": "2026-12-10T06:35:49.023Z",
       "firstIndexedAt": "2026-12-09T23:15:35.106Z",
       "url": "https://www.dreamworkhq.com/job/95e9c4e4-3c01-4d94-92f7-6250d6ec3425?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
-      "id": "fad1cd94-44e6-441c-93a5-e730f0e0a584",
-      "title": "Site Reliability Engineer",
-      "company": "Microsoft",
-      "companyDomain": "microsoft.com",
-      "location": "Redmond, Washington, United States",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": null,
-      "firstIndexedAt": "2026-12-09T22:30:56.034Z",
-      "url": "https://www.dreamworkhq.com/job/fad1cd94-44e6-441c-93a5-e730f0e0a584?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
       "id": "7194fcd4-220b-47f2-91f0-5aa95de91e0d",
@@ -13785,7 +14025,7 @@
       "salaryMax": 80000,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-09T16:40:37.224Z",
+      "postedAt": "2026-12-09T16:51:51.942Z",
       "firstIndexedAt": "2026-12-09T22:10:01.644Z",
       "url": "https://www.dreamworkhq.com/job/6a0a904a-3f3a-4b9f-a691-bcfb920c0111?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -13845,7 +14085,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-08T23:35:46.907Z",
+      "postedAt": "2026-12-08T23:52:13.262Z",
       "firstIndexedAt": "2026-12-09T15:40:09.235Z",
       "url": "https://www.dreamworkhq.com/job/d39f1932-9d53-4b46-a996-efa6b1c5ce65?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -13950,7 +14190,7 @@
       "salaryMax": 116000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T09:27:59.845Z",
+      "postedAt": "2026-12-09T09:33:45.535Z",
       "firstIndexedAt": "2026-12-09T12:01:23.937Z",
       "url": "https://www.dreamworkhq.com/job/f9d398fa-1dbc-405e-89ed-491e34341b3c?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -13980,7 +14220,7 @@
       "salaryMax": 108800,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T05:10:19.593Z",
+      "postedAt": "2026-12-08T12:01:49.408Z",
       "firstIndexedAt": "2026-12-09T08:42:20.900Z",
       "url": "https://www.dreamworkhq.com/job/eedf8b25-30ef-4c80-a171-911a38b267d4?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -14160,7 +14400,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T11:44:18.584Z",
+      "postedAt": "2026-12-09T00:03:12.272Z",
       "firstIndexedAt": "2026-12-09T00:46:46.738Z",
       "url": "https://www.dreamworkhq.com/job/d69e38d7-1a0c-4218-a375-5c046ebf0f9c?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -14178,21 +14418,6 @@
       "postedAt": "2026-12-09T00:08:32.000Z",
       "firstIndexedAt": "2026-12-09T00:17:53.821Z",
       "url": "https://www.dreamworkhq.com/job/a185b0c1-7d5d-4442-b0dd-4864213ac48e?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
-      "id": "bdee05b2-673a-4963-b59f-175872e85090",
-      "title": "Flight Software Engineer I",
-      "company": "Rocket Lab",
-      "companyDomain": "rocketlabusa.com",
-      "location": "Littleton, CO",
-      "remoteType": "onsite",
-      "salaryMin": 81000,
-      "salaryMax": 112000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T19:46:39.000Z",
-      "firstIndexedAt": "2026-12-09T00:00:43.733Z",
-      "url": "https://www.dreamworkhq.com/job/bdee05b2-673a-4963-b59f-175872e85090?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
       "id": "680d76e8-4e2c-45ef-b70a-4f61629eeb01",
@@ -14265,7 +14490,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T23:49:26.444Z",
+      "postedAt": "2026-12-09T00:03:58.572Z",
       "firstIndexedAt": "2026-12-08T21:33:09.329Z",
       "url": "https://www.dreamworkhq.com/job/58e3d0ec-17a2-40ea-9ac1-bc80132f9fe9?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -14280,7 +14505,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T23:49:26.444Z",
+      "postedAt": "2026-12-09T00:03:58.572Z",
       "firstIndexedAt": "2026-12-08T21:33:09.329Z",
       "url": "https://www.dreamworkhq.com/job/34ddc23d-1c7c-475d-92f9-0c7b326fd26d?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -14295,7 +14520,7 @@
       "salaryMax": 64500,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T18:24:21.003Z",
+      "postedAt": "2026-12-08T09:36:28.289Z",
       "firstIndexedAt": "2026-12-08T21:18:14.500Z",
       "url": "https://www.dreamworkhq.com/job/e6f74963-3228-40ab-8720-56f13ced7af9?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -14400,7 +14625,7 @@
       "salaryMax": 110100,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-15T16:59:31.234Z",
+      "postedAt": "2026-12-15T12:13:00.286Z",
       "firstIndexedAt": "2026-12-08T18:43:46.426Z",
       "url": "https://www.dreamworkhq.com/job/cab61948-b4c6-4e57-a228-b24d41a75dc3?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -14460,7 +14685,7 @@
       "salaryMax": 129500,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T08:54:32.166Z",
+      "postedAt": "2026-12-09T12:58:54.279Z",
       "firstIndexedAt": "2026-12-08T15:24:59.289Z",
       "url": "https://www.dreamworkhq.com/job/8f014eb5-ee0a-4cc5-a90f-e3264551420a?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -14490,7 +14715,7 @@
       "salaryMax": 173250,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T03:03:30.234Z",
+      "postedAt": "2026-12-11T03:17:16.241Z",
       "firstIndexedAt": "2026-12-08T10:29:55.701Z",
       "url": "https://www.dreamworkhq.com/job/2647105c-9bad-4bf7-9298-35c6c4187065?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -14505,7 +14730,7 @@
       "salaryMax": 173250,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T03:03:20.876Z",
+      "postedAt": "2026-12-08T03:17:16.241Z",
       "firstIndexedAt": "2026-12-08T10:29:55.701Z",
       "url": "https://www.dreamworkhq.com/job/6760e053-24d9-44fd-b6ef-8e4913cbdba3?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -14520,7 +14745,7 @@
       "salaryMax": 173250,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T03:03:20.489Z",
+      "postedAt": "2026-12-08T03:17:16.241Z",
       "firstIndexedAt": "2026-12-08T10:29:55.701Z",
       "url": "https://www.dreamworkhq.com/job/8f7f3a0e-0ac7-4e3b-a8e0-65f04833c307?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -14535,7 +14760,7 @@
       "salaryMax": 173250,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-30T03:03:16.406Z",
+      "postedAt": "2026-12-30T03:17:16.241Z",
       "firstIndexedAt": "2026-12-08T10:29:55.701Z",
       "url": "https://www.dreamworkhq.com/job/f90864a5-2dd2-48c6-9af6-1f4c984f337e?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -14820,7 +15045,7 @@
       "salaryMax": 124800,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-06T09:46:02.067Z",
+      "postedAt": "2026-12-06T14:07:04.842Z",
       "firstIndexedAt": "2026-12-07T12:20:06.421Z",
       "url": "https://www.dreamworkhq.com/job/92799e0a-7ac8-47c9-8d03-5cda8b7d9dae?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -14945,6 +15170,21 @@
       "url": "https://www.dreamworkhq.com/job/8c436081-fce5-4e8a-8d26-868eba10298f?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
+      "id": "00209cfa-5899-44b0-9846-0693ba18643a",
+      "title": "Control Systems Engineer - Philadelphia, PA",
+      "company": "Military Spouse Corporate Career Network",
+      "companyDomain": "reyesholdings.com",
+      "location": "Philadelphia, Pennsylvania, United States",
+      "remoteType": "hybrid",
+      "salaryMin": 65200,
+      "salaryMax": 65200,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-05T03:38:46.000Z",
+      "firstIndexedAt": "2026-12-06T02:37:01.123Z",
+      "url": "https://www.dreamworkhq.com/job/00209cfa-5899-44b0-9846-0693ba18643a?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
       "id": "a178d793-6664-45ec-9091-62b407b04e60",
       "title": "Mechanical Engineer (Automation Vacuum Systems Engineering)",
       "company": "Brooksauto",
@@ -14955,7 +15195,7 @@
       "salaryMax": 123792,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T15:14:18.815Z",
+      "postedAt": "2026-12-04T15:20:31.073Z",
       "firstIndexedAt": "2026-12-05T21:02:26.493Z",
       "url": "https://www.dreamworkhq.com/job/a178d793-6664-45ec-9091-62b407b04e60?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -14970,7 +15210,7 @@
       "salaryMax": 118000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T18:45:51.859Z",
+      "postedAt": "2026-12-04T19:14:57.476Z",
       "firstIndexedAt": "2026-12-05T19:49:37.748Z",
       "url": "https://www.dreamworkhq.com/job/4b3864f2-b28b-4ba4-b40e-c5f4887d18b6?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -14985,7 +15225,7 @@
       "salaryMax": 102003,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-05T18:50:55.397Z",
+      "postedAt": "2026-12-05T10:29:21.132Z",
       "firstIndexedAt": "2026-12-05T17:54:40.894Z",
       "url": "https://www.dreamworkhq.com/job/0b738413-f28c-4d70-9f3e-8ccdc8db4663?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -15000,7 +15240,7 @@
       "salaryMax": 62400,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-05T18:26:15.751Z",
+      "postedAt": "2026-12-05T11:59:50.786Z",
       "firstIndexedAt": "2026-12-05T15:35:00.838Z",
       "url": "https://www.dreamworkhq.com/job/80754b4e-9813-40f7-aee7-900ad22b012f?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -15180,7 +15420,7 @@
       "salaryMax": 157300,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-05T03:03:16.563Z",
+      "postedAt": "2026-12-05T03:17:16.241Z",
       "firstIndexedAt": "2026-12-05T01:31:22.878Z",
       "url": "https://www.dreamworkhq.com/job/7189a690-c5aa-4928-a7ca-f70ee7d57673?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -15240,7 +15480,7 @@
       "salaryMax": 150850,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T11:19:49.860Z",
+      "postedAt": "2026-12-04T12:27:49.112Z",
       "firstIndexedAt": "2026-12-05T00:49:48.554Z",
       "url": "https://www.dreamworkhq.com/job/534f14fe-9995-4b00-a1a6-94211139c952?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -15270,7 +15510,7 @@
       "salaryMax": 143750,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-31T17:24:21.555Z",
+      "postedAt": "2026-12-31T13:28:13.732Z",
       "firstIndexedAt": "2026-12-05T00:02:48.429Z",
       "url": "https://www.dreamworkhq.com/job/be5dbad3-768b-4a80-9c37-a2b95a4911e1?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -15315,7 +15555,7 @@
       "salaryMax": 120000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T08:57:58.665Z",
+      "postedAt": "2026-12-04T12:42:53.363Z",
       "firstIndexedAt": "2026-12-04T22:54:43.076Z",
       "url": "https://www.dreamworkhq.com/job/1bb29127-3ee0-4d4d-b7c6-9c4aeace6b23?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -15330,7 +15570,7 @@
       "salaryMax": 143000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-05T07:19:52.170Z",
+      "postedAt": "2026-12-04T12:37:43.480Z",
       "firstIndexedAt": "2026-12-04T22:37:06.582Z",
       "url": "https://www.dreamworkhq.com/job/aca2363e-5100-40cc-b1ef-e79c3d635200?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -15363,21 +15603,6 @@
       "postedAt": "2026-12-04T19:22:46.000Z",
       "firstIndexedAt": "2026-12-04T20:31:25.604Z",
       "url": "https://www.dreamworkhq.com/job/69b0bd92-20fe-41d0-9080-16f131ee0dfc?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
-      "id": "55fb0fbb-f38c-445c-9fd6-4d71dbf7824b",
-      "title": "Systems Engineer I - 20379",
-      "company": "Cox Enterprises",
-      "companyDomain": "coxinc.com",
-      "location": "Atlanta GA",
-      "remoteType": "hybrid",
-      "salaryMin": 67100,
-      "salaryMax": 100700,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T09:15:29.412Z",
-      "firstIndexedAt": "2026-12-04T20:17:14.742Z",
-      "url": "https://www.dreamworkhq.com/job/55fb0fbb-f38c-445c-9fd6-4d71dbf7824b?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
       "id": "09e37723-34ab-453f-8fa0-e8d8ae7ed6bc",
@@ -15450,7 +15675,7 @@
       "salaryMax": 113000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-17T11:43:20.413Z",
+      "postedAt": "2026-12-17T23:49:45.710Z",
       "firstIndexedAt": "2026-12-04T16:45:42.471Z",
       "url": "https://www.dreamworkhq.com/job/813c537d-0e94-46a3-85b6-4e6b70e06aca?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -15585,7 +15810,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2027-01-01T07:07:07.638Z",
+      "postedAt": "2026-12-31T19:26:52.081Z",
       "firstIndexedAt": "2026-12-04T06:07:31.365Z",
       "url": "https://www.dreamworkhq.com/job/a1ef9314-54a6-432f-97a2-5b1fa7be4bfb?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -15615,7 +15840,7 @@
       "salaryMax": 85000,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-03T16:40:25.680Z",
+      "postedAt": "2026-12-03T16:51:30.173Z",
       "firstIndexedAt": "2026-12-04T03:18:56.077Z",
       "url": "https://www.dreamworkhq.com/job/878d41d1-1a31-4d24-8c8b-fe937a82bebc?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -15735,7 +15960,7 @@
       "salaryMax": 131100,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T05:10:19.593Z",
+      "postedAt": "2026-12-03T12:01:49.408Z",
       "firstIndexedAt": "2026-12-03T20:55:51.944Z",
       "url": "https://www.dreamworkhq.com/job/b1467961-401f-419f-b471-96c6463dccbb?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -15765,7 +15990,7 @@
       "salaryMax": 95000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T02:16:18.884Z",
+      "postedAt": "2026-12-04T02:31:25.474Z",
       "firstIndexedAt": "2026-12-03T20:04:35.133Z",
       "url": "https://www.dreamworkhq.com/job/e39c4109-403c-41b2-b1c9-1b510191d6a1?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -15825,7 +16050,7 @@
       "salaryMax": 152000,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-04T03:03:30.611Z",
+      "postedAt": "2026-12-04T03:17:13.347Z",
       "firstIndexedAt": "2026-12-03T17:41:46.948Z",
       "url": "https://www.dreamworkhq.com/job/16fc8293-0f59-47a6-acbd-662d458444ee?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -15855,7 +16080,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T14:57:44.171Z",
+      "postedAt": "2026-12-03T15:11:25.913Z",
       "firstIndexedAt": "2026-12-03T17:02:47.566Z",
       "url": "https://www.dreamworkhq.com/job/fb80d743-45e4-43bf-9fad-4aa0b2ee1fac?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -16320,7 +16545,7 @@
       "salaryMax": 108800,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T05:10:19.593Z",
+      "postedAt": "2026-12-03T05:23:37.228Z",
       "firstIndexedAt": "2026-12-02T16:56:22.466Z",
       "url": "https://www.dreamworkhq.com/job/1310e915-46cb-474c-977d-62f161cba82b?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -16335,7 +16560,7 @@
       "salaryMax": 134550,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-23T15:53:36.166Z",
+      "postedAt": "2026-12-24T04:06:22.851Z",
       "firstIndexedAt": "2026-12-02T16:52:30.841Z",
       "url": "https://www.dreamworkhq.com/job/28aefa97-7bb0-453d-a1d0-7b8f88fffd87?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -16665,7 +16890,7 @@
       "salaryMax": 121890,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T18:02:56.753Z",
+      "postedAt": "2026-12-09T06:23:08.153Z",
       "firstIndexedAt": "2026-12-02T00:34:37.170Z",
       "url": "https://www.dreamworkhq.com/job/2f603ce5-e23a-4394-8be7-9d339133a36e?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -17925,7 +18150,7 @@
       "salaryMax": 95000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-15T05:05:08.423Z",
+      "postedAt": "2026-12-15T05:17:18.955Z",
       "firstIndexedAt": "2026-11-26T02:36:34.174Z",
       "url": "https://www.dreamworkhq.com/job/90a40494-165a-4b04-a5e0-2ee67534c19b?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -18855,7 +19080,7 @@
       "salaryMax": 135700,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-02T17:25:36.369Z",
+      "postedAt": "2026-12-02T20:28:46.633Z",
       "firstIndexedAt": "2026-11-24T22:50:25.567Z",
       "url": "https://www.dreamworkhq.com/job/1bc2b69e-7001-49e6-8960-8f434eaf8f5d?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -18930,7 +19155,7 @@
       "salaryMax": 133750,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-17T15:53:36.166Z",
+      "postedAt": "2026-12-18T04:06:22.851Z",
       "firstIndexedAt": "2026-11-24T20:03:09.635Z",
       "url": "https://www.dreamworkhq.com/job/7c93cf8c-6fe8-4e2d-af62-6e258dfac672?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -19170,24 +19395,9 @@
       "salaryMax": 124200,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-17T17:24:21.555Z",
+      "postedAt": "2026-12-17T13:28:13.732Z",
       "firstIndexedAt": "2026-11-24T01:20:12.106Z",
       "url": "https://www.dreamworkhq.com/job/76eef109-bf76-4f17-8c02-24a72bd83690?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
-      "id": "fd0cbe6e-60a5-4de2-bf20-3c62156ec69c",
-      "title": "Software Engineer, Agent Capabilities",
-      "company": "Monogram",
-      "companyDomain": "monogram.ai",
-      "location": "San Carlos",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "ai_first",
-      "postedAt": "2025-12-18T18:33:22.575Z",
-      "firstIndexedAt": "2026-11-24T00:31:41.510Z",
-      "url": "https://www.dreamworkhq.com/job/fd0cbe6e-60a5-4de2-bf20-3c62156ec69c?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
       "id": "baaa2a84-3dba-42ab-9870-f25e11113a58",
@@ -19215,7 +19425,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-28T16:22:14.459Z",
+      "postedAt": "2026-12-28T16:37:38.396Z",
       "firstIndexedAt": "2026-11-23T16:16:20.947Z",
       "url": "https://www.dreamworkhq.com/job/3cf357b2-e0b8-40b3-8e95-300d07cbce75?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -19230,7 +19440,7 @@
       "salaryMax": 120750,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-02T17:24:21.556Z",
+      "postedAt": "2026-12-02T19:18:42.264Z",
       "firstIndexedAt": "2026-11-22T16:33:34.461Z",
       "url": "https://www.dreamworkhq.com/job/bfe85dba-18ae-4262-bf1c-bf9cdf2f1e0e?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -19245,7 +19455,7 @@
       "salaryMax": 85001,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T17:24:21.555Z",
+      "postedAt": "2026-12-04T13:28:13.732Z",
       "firstIndexedAt": "2026-11-22T16:33:27.823Z",
       "url": "https://www.dreamworkhq.com/job/4f7ebe10-ec9a-46a2-acce-f629295cc5c8?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -19595,21 +19805,6 @@
       "url": "https://www.dreamworkhq.com/job/218091f5-b348-4a49-afa7-a86db5fe04b8?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
-      "id": "fa696280-83ce-4c63-affe-7376ebf8cdfd",
-      "title": "Fullstack Software Engineer II",
-      "company": "Avnet",
-      "companyDomain": "avnet.com",
-      "location": "Lexington, Kentucky, United States Of America",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-19T13:06:18.375Z",
-      "firstIndexedAt": "2026-11-20T15:03:08.836Z",
-      "url": "https://www.dreamworkhq.com/job/fa696280-83ce-4c63-affe-7376ebf8cdfd?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
       "id": "b25b25f6-6a3d-436a-bc7e-7f71f0a66de6",
       "title": "Test Engineer - Product Development",
       "company": "Analog Devices",
@@ -19935,7 +20130,7 @@
       "salaryMax": 96050,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-18T02:52:24.115Z",
+      "postedAt": "2026-12-18T03:01:43.564Z",
       "firstIndexedAt": "2026-11-19T12:15:58.652Z",
       "url": "https://www.dreamworkhq.com/job/2d6696da-ae3b-4805-af95-939d53895956?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -20085,7 +20280,7 @@
       "salaryMax": 120000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T08:57:58.665Z",
+      "postedAt": "2026-12-03T12:42:53.363Z",
       "firstIndexedAt": "2026-11-19T02:40:04.305Z",
       "url": "https://www.dreamworkhq.com/job/c17fa8ef-022b-49c6-aca6-5aaca7f6a517?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -20415,7 +20610,7 @@
       "salaryMax": 129700,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-16T16:59:31.233Z",
+      "postedAt": "2026-12-16T12:13:00.286Z",
       "firstIndexedAt": "2026-11-18T15:40:17.746Z",
       "url": "https://www.dreamworkhq.com/job/18bd0f11-70b4-4261-a170-f6d08a391660?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -20865,7 +21060,7 @@
       "salaryMax": 92000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-02T17:24:21.556Z",
+      "postedAt": "2026-12-02T19:18:42.264Z",
       "firstIndexedAt": "2026-11-17T03:39:55.368Z",
       "url": "https://www.dreamworkhq.com/job/9ad57709-f08f-4fc6-bfc3-84dbff859ff5?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -21285,7 +21480,7 @@
       "salaryMax": 173200,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-30T16:20:00.185Z",
+      "postedAt": "2026-12-30T16:39:08.019Z",
       "firstIndexedAt": "2026-11-15T05:02:55.169Z",
       "url": "https://www.dreamworkhq.com/job/ea3c0bb8-4ac5-4085-9573-e8216a1c00a4?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -21300,7 +21495,7 @@
       "salaryMax": 208000,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-17T20:09:22.306Z",
+      "postedAt": "2026-12-17T12:56:35.112Z",
       "firstIndexedAt": "2026-11-15T04:00:48.159Z",
       "url": "https://www.dreamworkhq.com/job/cb2e4191-ebbd-46fa-85e7-accde7eb84b9?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -21570,7 +21765,7 @@
       "salaryMax": 86250,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-23T17:24:21.555Z",
+      "postedAt": "2026-12-23T13:28:13.732Z",
       "firstIndexedAt": "2026-11-13T01:33:34.616Z",
       "url": "https://www.dreamworkhq.com/job/3bba6a33-b2f8-478b-9cbf-7c17c74be52a?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -21870,7 +22065,7 @@
       "salaryMax": 108800,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-05T05:10:19.593Z",
+      "postedAt": "2026-12-04T12:01:49.408Z",
       "firstIndexedAt": "2026-11-12T02:35:34.758Z",
       "url": "https://www.dreamworkhq.com/job/ba1571c8-e5e8-46b7-b00c-021972586337?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -22275,7 +22470,7 @@
       "salaryMax": 124200,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-15T15:53:36.159Z",
+      "postedAt": "2026-12-16T04:06:22.852Z",
       "firstIndexedAt": "2026-11-10T22:46:41.723Z",
       "url": "https://www.dreamworkhq.com/job/d9c25adc-a781-429c-a584-29eb0962826a?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -22443,21 +22638,6 @@
       "postedAt": "2026-11-06T20:50:27.000Z",
       "firstIndexedAt": "2026-11-08T16:00:55.879Z",
       "url": "https://www.dreamworkhq.com/job/5159b97c-974d-4c28-acb4-e8758455cca0?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
-      "id": "c1478201-9a58-4db4-8b44-d9ea0d5cf299",
-      "title": "Product Engineer, Full-Stack",
-      "company": "Granted",
-      "companyDomain": "granted.com",
-      "location": "New York City",
-      "remoteType": "onsite",
-      "salaryMin": 140000,
-      "salaryMax": 200000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-06T20:54:40.383Z",
-      "firstIndexedAt": "2026-11-07T19:00:44.936Z",
-      "url": "https://www.dreamworkhq.com/job/c1478201-9a58-4db4-8b44-d9ea0d5cf299?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
       "id": "6f44a47a-88d6-4cc1-a9a4-57769ed7e3b7",
@@ -22635,7 +22815,7 @@
       "salaryMax": 115900,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T16:59:31.234Z",
+      "postedAt": "2026-12-03T12:13:00.287Z",
       "firstIndexedAt": "2026-11-06T17:55:27.206Z",
       "url": "https://www.dreamworkhq.com/job/ac19d0d1-6da6-483f-b427-497b6b4550f3?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -22920,7 +23100,7 @@
       "salaryMax": 133400,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-15T15:14:20.772Z",
+      "postedAt": "2026-12-15T15:17:43.864Z",
       "firstIndexedAt": "2026-11-05T23:13:58.009Z",
       "url": "https://www.dreamworkhq.com/job/1f99d053-7fe9-45ac-97dd-8bd22548d73e?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -23010,7 +23190,7 @@
       "salaryMax": 92000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-02T17:24:21.556Z",
+      "postedAt": "2026-12-02T19:18:42.264Z",
       "firstIndexedAt": "2026-11-05T16:56:42.052Z",
       "url": "https://www.dreamworkhq.com/job/6bc26bc4-71d1-405e-8600-028e38c6ce09?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -23130,7 +23310,7 @@
       "salaryMax": 165200,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T16:21:10.592Z",
+      "postedAt": "2026-12-11T16:37:40.152Z",
       "firstIndexedAt": "2026-11-04T23:53:52.768Z",
       "url": "https://www.dreamworkhq.com/job/0f03b1e9-1073-449d-a323-a54d16c47b44?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -23475,7 +23655,7 @@
       "salaryMax": 80000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T23:43:10.593Z",
+      "postedAt": "2026-12-10T23:52:43.878Z",
       "firstIndexedAt": "2026-11-03T19:03:15.525Z",
       "url": "https://www.dreamworkhq.com/job/6612c16a-c2ee-4d07-abaa-38c0d69f18de?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -23550,7 +23730,7 @@
       "salaryMax": 124200,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-16T15:53:36.166Z",
+      "postedAt": "2026-12-17T04:06:22.851Z",
       "firstIndexedAt": "2026-11-03T17:49:07.989Z",
       "url": "https://www.dreamworkhq.com/job/99caaba4-972d-473f-920b-9b49556afbce?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -23625,7 +23805,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-15T18:22:54.564Z",
+      "postedAt": "2026-12-16T06:40:03.516Z",
       "firstIndexedAt": "2026-11-03T13:14:51.962Z",
       "url": "https://www.dreamworkhq.com/job/94d1f075-73c9-46c1-891a-16104d78f92f?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -23765,21 +23945,6 @@
       "url": "https://www.dreamworkhq.com/job/153e8e39-c5f5-4a6a-85a7-b150f37053ec?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
-      "id": "b64ef549-9f27-4f8a-8869-d2f7d90da41a",
-      "title": "Java Backend Developer Junior",
-      "company": "SAIC",
-      "companyDomain": "saic.com",
-      "location": "Ashburn, VA, United States",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-10T17:58:02.000Z",
-      "firstIndexedAt": "2026-11-02T18:46:13.808Z",
-      "url": "https://www.dreamworkhq.com/job/b64ef549-9f27-4f8a-8869-d2f7d90da41a?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
       "id": "3dc5520a-656c-4939-8862-17f81c514515",
       "title": "Robotics Software Engineer",
       "company": "Oceaneering",
@@ -23823,21 +23988,6 @@
       "postedAt": "2026-10-30T21:16:05.000Z",
       "firstIndexedAt": "2026-10-31T14:45:46.296Z",
       "url": "https://www.dreamworkhq.com/job/20082ebc-7995-4239-9752-65cd7f4cf9ad?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
-      "id": "4965f39e-7d86-417d-adca-602509aff87d",
-      "title": "Cybersecurity Engineer (Application Security)",
-      "company": "City of New York",
-      "companyDomain": "nyc.gov",
-      "location": "New York City, NY, United States",
-      "remoteType": "onsite",
-      "salaryMin": 75000,
-      "salaryMax": 95000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-10-31T11:35:58.563Z",
-      "firstIndexedAt": "2026-10-31T11:45:51.389Z",
-      "url": "https://www.dreamworkhq.com/job/4965f39e-7d86-417d-adca-602509aff87d?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
       "id": "1849da7c-612d-4498-9488-2ba6ab4153d9",
@@ -23940,7 +24090,7 @@
       "salaryMax": 143750,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-15T15:53:36.167Z",
+      "postedAt": "2026-12-16T04:06:22.852Z",
       "firstIndexedAt": "2026-10-30T22:39:28.075Z",
       "url": "https://www.dreamworkhq.com/job/0bbb2e1a-e7ba-4e9d-bb2c-2cad106a23b5?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -24063,36 +24213,6 @@
       "postedAt": "2026-10-29T19:22:21.000Z",
       "firstIndexedAt": "2026-10-30T02:16:04.841Z",
       "url": "https://www.dreamworkhq.com/job/b2cf8c99-0ae5-48ed-a57d-5cdc69b7790e?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
-      "id": "5d775b17-88b7-44c9-adff-8a12f83d53e2",
-      "title": "Associate Test Engineer",
-      "company": "Analog Devices",
-      "companyDomain": "analog.com",
-      "location": "US, CA, San Jose, Rio Robles",
-      "remoteType": "onsite",
-      "salaryMin": 60800,
-      "salaryMax": 83600,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-10-30T05:02:50.070Z",
-      "firstIndexedAt": "2026-10-30T02:11:14.647Z",
-      "url": "https://www.dreamworkhq.com/job/5d775b17-88b7-44c9-adff-8a12f83d53e2?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
-      "id": "08a8a296-e44d-4004-8e72-97b7dc42153a",
-      "title": "Morningstar Development Program (MDP): Associate Software Engineer (Central Tech AI)",
-      "company": "Morningstar",
-      "companyDomain": "morningstar.com",
-      "location": "Chicago",
-      "remoteType": "hybrid",
-      "salaryMin": 92143,
-      "salaryMax": 92143,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-18T00:38:04.410Z",
-      "firstIndexedAt": "2026-10-29T21:23:21.228Z",
-      "url": "https://www.dreamworkhq.com/job/08a8a296-e44d-4004-8e72-97b7dc42153a?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
       "id": "f0b5a83e-7d7c-4764-a0d9-d939029f3af5",
@@ -24410,21 +24530,6 @@
       "url": "https://www.dreamworkhq.com/job/0a8793bb-505c-4b2e-958b-f5a7a1aa4e18?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
-      "id": "c113db04-b9ea-4318-b5de-986bf7013971",
-      "title": "Data Analyst-Associate (On-Site)",
-      "company": "UT Health San Antonio Staff Positions",
-      "companyDomain": "uthscsa.edu",
-      "location": "San Antonio, TX, United States",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-18T19:12:55.000Z",
-      "firstIndexedAt": "2026-10-28T00:45:37.469Z",
-      "url": "https://www.dreamworkhq.com/job/c113db04-b9ea-4318-b5de-986bf7013971?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
       "id": "fd0684d6-4e57-4862-ade6-2389cda09255",
       "title": "Frontend Engineer, AI Business Automation, Prime Video",
       "company": "Amazon",
@@ -24588,6 +24693,21 @@
       "postedAt": "2026-10-26T17:09:20.000Z",
       "firstIndexedAt": "2026-10-27T09:45:26.944Z",
       "url": "https://www.dreamworkhq.com/job/b2e559fd-04ce-4721-be43-3fbefbc4f96b?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "e99940db-feea-460d-add8-6bdb0ea1b659",
+      "title": "Avionics Systems Engineer",
+      "company": "Parsons Corporation",
+      "companyDomain": "parsons.com",
+      "location": "US - CA, Torrance",
+      "remoteType": null,
+      "salaryMin": 74800,
+      "salaryMax": 130900,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-10-26T16:33:28.631Z",
+      "firstIndexedAt": "2026-10-27T06:20:55.464Z",
+      "url": "https://www.dreamworkhq.com/job/e99940db-feea-460d-add8-6bdb0ea1b659?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
       "id": "2a054ad8-7c92-4944-b181-25c16045931b",
@@ -24840,7 +24960,7 @@
       "salaryMax": 124200,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-17T15:14:20.772Z",
+      "postedAt": "2026-12-17T15:17:43.864Z",
       "firstIndexedAt": "2026-10-23T16:17:12.359Z",
       "url": "https://www.dreamworkhq.com/job/51cd56b8-d503-4db1-a51f-552ee9fb3583?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -24945,7 +25065,7 @@
       "salaryMax": 105000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-16T09:26:10.776Z",
+      "postedAt": "2026-12-16T21:36:54.084Z",
       "firstIndexedAt": "2026-10-22T21:24:27.336Z",
       "url": "https://www.dreamworkhq.com/job/0d4e962d-50a5-4a42-999c-0f550ada40f6?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -25083,21 +25203,6 @@
       "postedAt": "2026-10-22T00:52:35.726Z",
       "firstIndexedAt": "2026-10-22T11:45:51.453Z",
       "url": "https://www.dreamworkhq.com/job/def6e556-7ab7-447e-9d96-6debedd5ca73?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
-      "id": "f3f78d95-0560-4681-8f4e-17d5c35b3677",
-      "title": "Software Engineer",
-      "company": "Thomson Reuters",
-      "companyDomain": "thomsonreuters.com",
-      "location": "United States of America, Eagan, Minnesota; United States of America, Frisco, Texas; Canada, Toronto, Ontario; United States of America, Ann Arbor, Michigan",
-      "remoteType": "hybrid",
-      "salaryMin": 82000,
-      "salaryMax": 152200,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-19T02:54:40.366Z",
-      "firstIndexedAt": "2026-10-22T09:07:14.486Z",
-      "url": "https://www.dreamworkhq.com/job/f3f78d95-0560-4681-8f4e-17d5c35b3677?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
       "id": "3668217a-1929-490a-8a9d-804a0e377aef",
@@ -25320,7 +25425,7 @@
       "salaryMax": 109200,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2027-01-01T17:07:52.564Z",
+      "postedAt": "2027-01-01T17:20:25.715Z",
       "firstIndexedAt": "2026-10-21T09:31:41.891Z",
       "url": "https://www.dreamworkhq.com/job/085d619d-93d7-49c7-b071-f2e6e7958d29?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -25380,7 +25485,7 @@
       "salaryMax": 144200,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T05:10:19.592Z",
+      "postedAt": "2026-12-10T12:01:49.407Z",
       "firstIndexedAt": "2026-10-21T07:18:44.132Z",
       "url": "https://www.dreamworkhq.com/job/0c286d75-fd3a-4a1e-8692-5d99e268b0c7?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -25395,7 +25500,7 @@
       "salaryMax": 185000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-29T18:26:15.750Z",
+      "postedAt": "2026-12-29T12:13:00.325Z",
       "firstIndexedAt": "2026-10-21T01:39:37.287Z",
       "url": "https://www.dreamworkhq.com/job/02d6e0a8-6cd2-43f8-b5a6-19eac2decc37?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -26250,7 +26355,7 @@
       "salaryMax": 79900,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T18:24:21.003Z",
+      "postedAt": "2026-12-03T09:36:28.289Z",
       "firstIndexedAt": "2026-10-14T04:24:41.727Z",
       "url": "https://www.dreamworkhq.com/job/c327cff4-c9a4-4f29-be49-de98c0f5bdb8?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -26370,7 +26475,7 @@
       "salaryMax": 89700,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-15T15:14:20.772Z",
+      "postedAt": "2026-12-15T15:17:43.864Z",
       "firstIndexedAt": "2026-10-13T14:22:49.251Z",
       "url": "https://www.dreamworkhq.com/job/c9ac6bda-dbe0-4888-98a0-03124133d776?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -26520,7 +26625,7 @@
       "salaryMax": 97600,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T16:40:37.224Z",
+      "postedAt": "2026-12-03T16:51:43.342Z",
       "firstIndexedAt": "2026-10-10T19:33:34.336Z",
       "url": "https://www.dreamworkhq.com/job/16f43533-bc6c-4b90-8ef1-dd65e6d191a0?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -26535,7 +26640,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-15T00:36:53.999Z",
+      "postedAt": "2026-12-15T00:49:20.467Z",
       "firstIndexedAt": "2026-10-10T18:35:16.687Z",
       "url": "https://www.dreamworkhq.com/job/5e4d2478-47e1-47de-a3e0-7efd0145d6a3?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -27065,21 +27170,6 @@
       "url": "https://www.dreamworkhq.com/job/a0652256-5865-4049-aebc-b8a7337e75d4?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
-      "id": "2b22d9d7-5d37-4633-a1b1-3f1b47bc8e48",
-      "title": "Software Engineer, Systems ML - Compilers / Kernels",
-      "company": "Meta",
-      "companyDomain": "meta.com",
-      "location": "Menlo Park, CA",
-      "remoteType": null,
-      "salaryMin": 121992,
-      "salaryMax": 181000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_first",
-      "postedAt": null,
-      "firstIndexedAt": "2026-10-08T02:57:27.337Z",
-      "url": "https://www.dreamworkhq.com/job/2b22d9d7-5d37-4633-a1b1-3f1b47bc8e48?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
       "id": "564d5797-d49b-4905-9368-831396a70130",
       "title": "Electronics Test Engineer",
       "company": "Silvus",
@@ -27210,7 +27300,7 @@
       "salaryMax": 105300,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-12T15:14:20.772Z",
+      "postedAt": "2026-12-12T15:17:43.864Z",
       "firstIndexedAt": "2026-10-07T17:48:01.184Z",
       "url": "https://www.dreamworkhq.com/job/d336e24b-bb01-42ff-94f0-be9d0313f03d?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -27240,7 +27330,7 @@
       "salaryMax": 141000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-18T09:37:39.158Z",
+      "postedAt": "2026-12-18T09:48:53.012Z",
       "firstIndexedAt": "2026-10-07T16:34:00.363Z",
       "url": "https://www.dreamworkhq.com/job/7e74e50d-c3c5-4074-8e80-818e448c21a5?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -27435,7 +27525,7 @@
       "salaryMax": 115575,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-17T17:24:21.555Z",
+      "postedAt": "2026-12-17T13:28:13.732Z",
       "firstIndexedAt": "2026-10-06T22:37:09.069Z",
       "url": "https://www.dreamworkhq.com/job/a69ea631-2a63-45cf-ac82-944494e9dd69?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -28080,7 +28170,7 @@
       "salaryMax": 155250,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T17:24:21.556Z",
+      "postedAt": "2026-12-04T13:28:13.732Z",
       "firstIndexedAt": "2026-10-02T04:54:56.381Z",
       "url": "https://www.dreamworkhq.com/job/2795c1ab-d633-45e2-b9ad-d2131a5b7e7d?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -28095,7 +28185,7 @@
       "salaryMax": 161000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T17:24:21.556Z",
+      "postedAt": "2026-12-04T13:28:13.732Z",
       "firstIndexedAt": "2026-10-02T04:54:56.381Z",
       "url": "https://www.dreamworkhq.com/job/43db3765-aa04-4c6b-aaaf-8b861684dd63?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -28110,7 +28200,7 @@
       "salaryMax": 205850,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T17:24:21.556Z",
+      "postedAt": "2026-12-04T13:28:13.732Z",
       "firstIndexedAt": "2026-10-02T04:54:56.381Z",
       "url": "https://www.dreamworkhq.com/job/60fec240-3bcd-4e63-97ad-cf3a016af350?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -28425,7 +28515,7 @@
       "salaryMax": 124000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-21T08:17:11.978Z",
+      "postedAt": "2026-12-21T08:36:24.591Z",
       "firstIndexedAt": "2026-09-30T00:38:34.616Z",
       "url": "https://www.dreamworkhq.com/job/de88169f-7de3-4561-9efe-840024a32069?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -28710,7 +28800,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-16T12:28:07.255Z",
+      "postedAt": "2026-12-16T15:33:53.538Z",
       "firstIndexedAt": "2026-09-26T00:31:55.735Z",
       "url": "https://www.dreamworkhq.com/job/84087ab2-5cc6-4b3b-a1d2-f7d2997675d7?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -29265,7 +29355,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-02T18:36:59.563Z",
+      "postedAt": "2026-12-02T23:51:28.305Z",
       "firstIndexedAt": "2026-09-22T14:56:58.028Z",
       "url": "https://www.dreamworkhq.com/job/b1cdac89-ee6c-464d-8231-ca332d6e746d?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -29715,7 +29805,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-23T18:26:15.750Z",
+      "postedAt": "2026-12-23T11:59:50.786Z",
       "firstIndexedAt": "2026-09-16T22:45:09.809Z",
       "url": "https://www.dreamworkhq.com/job/a0b985d1-b679-49fb-b0e4-d138d2ff33c5?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -29760,7 +29850,7 @@
       "salaryMax": 133400,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-22T15:53:36.166Z",
+      "postedAt": "2026-12-23T04:06:22.851Z",
       "firstIndexedAt": "2026-09-16T19:17:03.873Z",
       "url": "https://www.dreamworkhq.com/job/f770c6ba-4018-409b-b17b-c35897fc1e0c?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -29835,7 +29925,7 @@
       "salaryMax": 173250,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-30T03:03:20.947Z",
+      "postedAt": "2026-12-30T03:17:16.241Z",
       "firstIndexedAt": "2026-09-16T05:41:57.401Z",
       "url": "https://www.dreamworkhq.com/job/076db6a4-b9e8-4a8e-ab2f-a2e4fb3ea2c5?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -29865,7 +29955,7 @@
       "salaryMax": 145500,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-23T18:13:51.006Z",
+      "postedAt": "2026-12-24T06:23:15.095Z",
       "firstIndexedAt": "2026-09-16T01:14:11.239Z",
       "url": "https://www.dreamworkhq.com/job/5368eee8-bd6d-4f48-ae43-c84e00502d92?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -30195,7 +30285,7 @@
       "salaryMax": 110300,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T17:45:09.249Z",
+      "postedAt": "2026-12-04T05:55:11.432Z",
       "firstIndexedAt": "2026-09-11T20:13:24.083Z",
       "url": "https://www.dreamworkhq.com/job/70c29162-ae90-4779-afec-19d4ce9e9a34?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -30390,7 +30480,7 @@
       "salaryMax": 124000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T06:10:35.006Z",
+      "postedAt": "2026-12-10T06:35:49.023Z",
       "firstIndexedAt": "2026-09-10T00:05:19.641Z",
       "url": "https://www.dreamworkhq.com/job/7f578170-bf68-4737-8434-7def5734ada9?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -30420,7 +30510,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-29T15:44:12.112Z",
+      "postedAt": "2026-12-30T04:05:23.718Z",
       "firstIndexedAt": "2026-09-09T19:04:54.081Z",
       "url": "https://www.dreamworkhq.com/job/8ccc96a9-81cd-4c17-84b5-c2c41b352f62?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -30735,7 +30825,7 @@
       "salaryMax": 80000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-23T18:25:54.585Z",
+      "postedAt": "2026-12-23T11:59:50.786Z",
       "firstIndexedAt": "2026-09-03T17:30:01.000Z",
       "url": "https://www.dreamworkhq.com/job/84918798-6931-4461-92db-0a2ded651974?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -32025,7 +32115,7 @@
       "salaryMax": 131100,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-18T05:10:19.591Z",
+      "postedAt": "2026-12-17T12:01:49.406Z",
       "firstIndexedAt": "2026-08-21T06:20:53.581Z",
       "url": "https://www.dreamworkhq.com/job/ea932ad6-e6f2-41cc-91b7-f4569726708a?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -32100,7 +32190,7 @@
       "salaryMax": 110000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-18T16:20:07.218Z",
+      "postedAt": "2026-12-18T17:06:48.165Z",
       "firstIndexedAt": "2026-08-19T22:51:09.982Z",
       "url": "https://www.dreamworkhq.com/job/0ffd15fa-6df7-464c-a6c3-6b7a7c5230e0?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -33285,7 +33375,7 @@
       "salaryMax": 207000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-23T15:22:17.594Z",
+      "postedAt": "2026-12-23T15:42:11.916Z",
       "firstIndexedAt": "2026-07-28T02:30:35.033Z",
       "url": "https://www.dreamworkhq.com/job/7d35fab4-14b2-4da9-92b6-e04c91a9569d?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -33360,7 +33450,7 @@
       "salaryMax": 207000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-30T15:22:17.594Z",
+      "postedAt": "2026-12-30T15:42:11.916Z",
       "firstIndexedAt": "2026-07-24T12:30:44.511Z",
       "url": "https://www.dreamworkhq.com/job/32ce751b-9784-4d7a-82de-7a634380448d?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -33505,12 +33595,12 @@
       "company": "CrowdStrike",
       "companyDomain": "crowdstrike.com",
       "location": "USA - Remote; USA - St. Louis, MO",
-      "remoteType": "hybrid",
+      "remoteType": "remote",
       "salaryMin": 85000,
       "salaryMax": 120000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T05:05:08.424Z",
+      "postedAt": "2026-12-04T05:17:18.466Z",
       "firstIndexedAt": "2026-07-21T22:30:55.085Z",
       "url": "https://www.dreamworkhq.com/job/dbc9d74f-8c4c-4533-bb27-57aaa7f38fe1?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -34140,7 +34230,7 @@
       "salaryMax": 124000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-30T06:10:35.004Z",
+      "postedAt": "2026-12-30T06:35:49.022Z",
       "firstIndexedAt": "2026-07-09T06:06:41.372Z",
       "url": "https://www.dreamworkhq.com/job/b755da5a-965c-40eb-8fa8-48ab78e4e3be?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -34188,21 +34278,6 @@
       "postedAt": "2026-07-07T18:11:53.000Z",
       "firstIndexedAt": "2026-07-08T06:07:17.857Z",
       "url": "https://www.dreamworkhq.com/job/83d00e22-a850-4772-a8a1-2dcad6f1b6f6?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
-      "id": "408ddc42-2937-4912-a35b-ca846fdc3fa4",
-      "title": "Kubernetes Platform Junior Engineer",
-      "company": "Vanguard",
-      "companyDomain": "vanguard.com",
-      "location": "Malvern, PA",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-12T06:50:35.351Z",
-      "firstIndexedAt": "2026-07-08T06:04:29.693Z",
-      "url": "https://www.dreamworkhq.com/job/408ddc42-2937-4912-a35b-ca846fdc3fa4?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
       "id": "22dda05c-b158-4c71-8111-31941474ca5a",
@@ -35145,7 +35220,7 @@
       "salaryMax": 105300,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-17T15:53:36.166Z",
+      "postedAt": "2026-12-18T04:06:22.851Z",
       "firstIndexedAt": "2026-06-11T06:01:51.260Z",
       "url": "https://www.dreamworkhq.com/job/03ebf3f3-f3f7-4772-8a7a-d0a2af9f8033?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -36360,7 +36435,7 @@
       "salaryMax": 128000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-15T18:50:12.956Z",
+      "postedAt": "2026-12-15T19:16:36.503Z",
       "firstIndexedAt": "2026-05-28T04:59:10.415Z",
       "url": "https://www.dreamworkhq.com/job/043449cf-cd9f-44e2-96a5-96ba298e6ab6?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -36375,7 +36450,7 @@
       "salaryMax": 206000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-15T18:50:12.116Z",
+      "postedAt": "2026-12-15T19:16:36.503Z",
       "firstIndexedAt": "2026-05-28T04:59:10.415Z",
       "url": "https://www.dreamworkhq.com/job/e92728fd-a969-4098-a7f3-dc6f772669b5?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -36390,7 +36465,7 @@
       "salaryMax": 106000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-15T18:50:12.048Z",
+      "postedAt": "2026-12-15T19:16:36.503Z",
       "firstIndexedAt": "2026-05-28T04:58:58.980Z",
       "url": "https://www.dreamworkhq.com/job/a81117ad-690d-46cb-9be4-1f308cdf3240?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -37575,7 +37650,7 @@
       "salaryMax": 124200,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-01T01:17:23.470Z",
+      "postedAt": "2027-01-01T15:17:43.864Z",
       "firstIndexedAt": "2026-03-24T01:02:19.421Z",
       "url": "https://www.dreamworkhq.com/job/acd6730d-8070-443b-be31-4a964a5681bc?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -37590,7 +37665,7 @@
       "salaryMax": 124200,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-01T01:17:23.394Z",
+      "postedAt": "2027-01-01T15:17:43.864Z",
       "firstIndexedAt": "2026-03-24T01:02:19.358Z",
       "url": "https://www.dreamworkhq.com/job/673a839b-9cb9-4670-a2b2-32d71d3a5c26?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -37605,7 +37680,7 @@
       "salaryMax": 124200,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-15T15:53:36.167Z",
+      "postedAt": "2026-12-16T04:06:22.852Z",
       "firstIndexedAt": "2026-03-24T01:02:12.450Z",
       "url": "https://www.dreamworkhq.com/job/175f4baa-5fc2-4d9e-bce2-4016e8db8888?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -37623,6 +37698,66 @@
       "postedAt": "2026-11-25T17:41:54.122Z",
       "firstIndexedAt": "2026-03-24T00:43:43.977Z",
       "url": "https://www.dreamworkhq.com/job/1c3d455e-c1c4-432c-bc6c-48aeb01fadbd?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "394cb82b-0d89-4a46-91e5-159f4fd7b4ae",
+      "title": "DevOps Engineer - AI Platform Operations & Integration",
+      "company": "Cagents",
+      "companyDomain": "cai.io",
+      "location": "India - Bengaluru",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "ai_explicit",
+      "postedAt": "2026-12-24T17:02:32.301Z",
+      "firstIndexedAt": "2027-01-02T14:34:53.093Z",
+      "url": "https://www.dreamworkhq.com/job/394cb82b-0d89-4a46-91e5-159f4fd7b4ae?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "0f0dee0e-92f5-44b4-bcf7-b218aa2f1543",
+      "title": "DevOps/MLOps Engineer",
+      "company": "Cagents",
+      "companyDomain": "cai.io",
+      "location": "India - Bengaluru",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "ai_first",
+      "postedAt": "2026-12-14T17:02:32.301Z",
+      "firstIndexedAt": "2027-01-02T14:34:53.093Z",
+      "url": "https://www.dreamworkhq.com/job/0f0dee0e-92f5-44b4-bcf7-b218aa2f1543?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "67ea0986-584f-4783-9b83-e62498bc3128",
+      "title": "Data Engineer I",
+      "company": "Jobgether",
+      "companyDomain": "jobgether.com",
+      "location": "India",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2027-01-01T16:01:18.000Z",
+      "firstIndexedAt": "2027-01-02T02:40:55.804Z",
+      "url": "https://www.dreamworkhq.com/job/67ea0986-584f-4783-9b83-e62498bc3128?utm_source=github&utm_campaign=gh-new-grad-swe"
+    },
+    {
+      "id": "165752dc-f540-4840-9a48-39ac4733d6b1",
+      "title": "Salesforce Application Developer I",
+      "company": "Thermo Fisher Scientific",
+      "companyDomain": "thermofisher.com",
+      "location": "India - Bangalore - Remote",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2027-01-01T02:34:45.000Z",
+      "firstIndexedAt": "2027-01-02T02:38:47.188Z",
+      "url": "https://www.dreamworkhq.com/job/165752dc-f540-4840-9a48-39ac4733d6b1?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
       "id": "319b42c5-267a-47df-8403-4c868aaa74e2",
@@ -38045,21 +38180,6 @@
       "url": "https://www.dreamworkhq.com/job/ae3e07fd-c873-4f5f-b8a1-82984a3a229a?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
-      "id": "7273fcb7-0336-4d46-bf2f-3ff5742308b8",
-      "title": "SOFTWARE SOLUTIONS DEVELOPMENT ASSOCIATE I - REMOTE MODEL - ENGINEERING COLOMBIA",
-      "company": "BBVA",
-      "companyDomain": "bbva.com",
-      "location": "11001, Bogotá. D.C., Distrito Capital de Bogotá",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-24T20:11:07.468Z",
-      "firstIndexedAt": "2026-12-24T18:20:58.974Z",
-      "url": "https://www.dreamworkhq.com/job/7273fcb7-0336-4d46-bf2f-3ff5742308b8?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
       "id": "b3b74d7a-a794-490b-b42f-5fbf6532ff8a",
       "title": "Software Development Engineer",
       "company": "Accenture",
@@ -38085,7 +38205,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_enabled",
-      "postedAt": "2026-12-24T14:55:36.043Z",
+      "postedAt": "2026-12-24T16:33:27.057Z",
       "firstIndexedAt": "2026-12-24T04:20:17.622Z",
       "url": "https://www.dreamworkhq.com/job/e3eb9825-0f9e-46c9-a42c-78455c65aad9?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -38375,21 +38495,6 @@
       "url": "https://www.dreamworkhq.com/job/ea84fc37-76e2-4903-8165-64f8038d74c5?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
-      "id": "b7ac5620-23f6-4ce8-8e96-0bdaa48b2a4c",
-      "title": "Junior/Middle QA Engineer (#6176) (Gamedev)",
-      "company": "N-iX",
-      "companyDomain": "n-ix.com",
-      "location": "Ukraine",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-22T10:26:34.728Z",
-      "firstIndexedAt": "2026-12-22T14:51:22.134Z",
-      "url": "https://www.dreamworkhq.com/job/b7ac5620-23f6-4ce8-8e96-0bdaa48b2a4c?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
       "id": "3439c051-2194-422e-bb67-1404a7bdda39",
       "title": "Thermal Test Engineer",
       "company": "Celestica International LP",
@@ -38585,21 +38690,6 @@
       "url": "https://www.dreamworkhq.com/job/14fdb261-eb41-44e8-8c8b-70f1646c28fa?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
-      "id": "1fddf483-2782-4a4b-bfe1-273b4626f010",
-      "title": "Junior General QA Engineer",
-      "company": "Viso",
-      "companyDomain": "viso.tech",
-      "location": "Remote",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-21T14:34:31.094Z",
-      "firstIndexedAt": "2026-12-21T15:19:28.267Z",
-      "url": "https://www.dreamworkhq.com/job/1fddf483-2782-4a4b-bfe1-273b4626f010?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
       "id": "8044ce21-1af0-4a1d-9058-3713f627bba1",
       "title": "Full-Stack Engineer - Remote",
       "company": "Sprinto",
@@ -38643,21 +38733,6 @@
       "postedAt": "2026-12-18T13:07:35.000Z",
       "firstIndexedAt": "2026-12-20T11:00:43.135Z",
       "url": "https://www.dreamworkhq.com/job/d5a20637-40bb-4d39-9b69-84e46f303434?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
-      "id": "9ab38da8-cc83-4c65-b38f-fbf275255c03",
-      "title": "QA Manual",
-      "company": "DNK",
-      "companyDomain": null,
-      "location": "Remote",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-19T12:32:41.284Z",
-      "firstIndexedAt": "2026-12-19T22:50:54.351Z",
-      "url": "https://www.dreamworkhq.com/job/9ab38da8-cc83-4c65-b38f-fbf275255c03?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
       "id": "9060ba5a-a9f1-49f9-ad44-9f090b7568ca",
@@ -38820,7 +38895,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-18T06:33:13.826Z",
+      "postedAt": "2026-12-18T06:55:58.717Z",
       "firstIndexedAt": "2026-12-17T19:35:37.460Z",
       "url": "https://www.dreamworkhq.com/job/1d705327-8ab0-4137-a008-0a0abf52e1eb?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -38835,7 +38910,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-18T06:33:13.857Z",
+      "postedAt": "2026-12-18T06:55:58.717Z",
       "firstIndexedAt": "2026-12-17T19:35:37.460Z",
       "url": "https://www.dreamworkhq.com/job/f930d4ea-3c46-461e-bca2-c5a7d3990426?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -38985,7 +39060,7 @@
       "salaryMax": 41000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-24T00:00:00.000Z",
+      "postedAt": "2027-01-01T00:00:00.000Z",
       "firstIndexedAt": "2026-12-16T09:32:07.075Z",
       "url": "https://www.dreamworkhq.com/job/1e7921ef-01cb-4a51-b112-5a80d7275211?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -40025,21 +40100,6 @@
       "url": "https://www.dreamworkhq.com/job/9502e1ae-6500-49c4-af7e-b49a2d8844fa?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
     {
-      "id": "a21cdfb7-495c-4bb9-8e7f-0380c97d27e8",
-      "title": "JR Desenvolvimento Full Stack (Java e React) (Afirmativa para Pessoas com Deficiência - PCD)",
-      "company": "Ilia",
-      "companyDomain": "ilia.tech",
-      "location": "Brasil",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-23T20:05:22.000Z",
-      "firstIndexedAt": "2026-11-25T08:47:04.563Z",
-      "url": "https://www.dreamworkhq.com/job/a21cdfb7-495c-4bb9-8e7f-0380c97d27e8?utm_source=github&utm_campaign=gh-new-grad-swe"
-    },
-    {
       "id": "d9b1b0ac-cb29-42f1-8fa4-fdbb12f413a1",
       "title": "Data Scientist",
       "company": "Devsavant",
@@ -40065,7 +40125,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-29T09:56:05.752Z",
+      "postedAt": "2026-12-29T22:06:44.237Z",
       "firstIndexedAt": "2026-11-23T12:30:55.742Z",
       "url": "https://www.dreamworkhq.com/job/99e50308-39b3-4864-8264-2c22a22229fd?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -40170,7 +40230,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-14T14:41:48.102Z",
+      "postedAt": "2026-12-15T02:47:20.711Z",
       "firstIndexedAt": "2026-11-16T23:07:07.924Z",
       "url": "https://www.dreamworkhq.com/job/f4535154-a472-4dcb-bfb0-cb63077b8635?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -40620,7 +40680,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-21T16:40:37.223Z",
+      "postedAt": "2026-12-21T16:51:58.591Z",
       "firstIndexedAt": "2026-10-10T19:33:34.336Z",
       "url": "https://www.dreamworkhq.com/job/e693057c-dac7-4bd1-b00e-be84e10099fc?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
@@ -40950,7 +41010,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_enabled",
-      "postedAt": "2026-12-14T21:08:02.948Z",
+      "postedAt": "2026-12-14T21:23:26.114Z",
       "firstIndexedAt": "2026-09-17T03:37:43.061Z",
       "url": "https://www.dreamworkhq.com/job/8007328a-0713-446d-a8af-5cc43ac3d3fa?utm_source=github&utm_campaign=gh-new-grad-swe"
     },
